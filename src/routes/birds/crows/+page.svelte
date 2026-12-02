@@ -3,12 +3,19 @@
 	import c01 from '$lib/images/birds/2026/09/2026-09-02-173122-PR.jpg?enhanced';
 	import c02 from '$lib/images/birds/2026/10/2026-10-24-162900.jpg?enhanced';
 	import c03 from '$lib/images/birds/2026/10/2026-10-24-163301.jpg?enhanced';
+	import c04 from '$lib/images/birds/2026/12/2026-12-01-152327.jpg?enhanced';
 
 	export const imagesArray = [
 		[
 			{
 				image: c01,
 				caption: '<strong>Black-billed Magpie</strong>. <br/>Three Hills, Alberta. September 2026'
+			}
+		],
+		[
+			{
+				image: c04,
+				caption: '<strong>Blue Jay</strong>. <br/>The Weaselhead, Calgary, Alberta. December 2026'
 			}
 		],
 		[

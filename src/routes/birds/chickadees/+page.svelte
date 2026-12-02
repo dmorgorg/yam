@@ -2,6 +2,9 @@
 	// american coot
 	import ch01 from '$lib/images/birds/2026/09/2026-09-20-153858.jpg?enhanced';
 	import ch02 from '$lib/images/birds/2026/09/2026-09-20-153938.jpg?enhanced';
+	import ch03 from '$lib/images/birds/2026/12/2026-12-01-152550.jpg?enhanced';
+	import ch04 from '$lib/images/birds/2026/12/2026-12-01-152525.jpg?enhanced';
+	import ch05 from '$lib/images/birds/2026/12/2026-12-01-152526.jpg?enhanced';
 
 	export const imagesArray = [
 		[
@@ -14,6 +17,23 @@
 				image: ch01,
 				caption:
 					' <strong>Black-capped Chickadee</strong>. <br/>Telford Lake, Leduc County, Alberta. September, 2026'
+			},
+			{
+				image: ch03,
+				caption:
+					' <strong>Black-capped Chickadee</strong>. <br/>The Weaselhead, Calgary, Alberta. December, 2026'
+			}
+		],
+		[
+			{
+				image: ch04,
+				caption:
+					' <strong>Mountain Chickadee</strong>. <br/>The Weaselhead, Calgary, Alberta. December, 2026'
+			},
+			{
+				image: ch05,
+				caption:
+					' <strong>Mountain Chickadee</strong>. <br/>The Weaselhead, Calgary, Alberta. December, 2026'
 			}
 		]
 	];
