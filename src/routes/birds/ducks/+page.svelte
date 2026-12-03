@@ -171,6 +171,11 @@
 	import d169 from '$lib/images/birds/2026/11/2026-11-09-171612.jpg?enhanced';
 	import d170 from '$lib/images/birds/2026/11/2026-11-09-171652.jpg?enhanced';
 	import d171 from '$lib/images/birds/2026/11/2026-11-09-171715.jpg?enhanced';
+	import d172 from '$lib/images/birds/2026/11/2026-11-11-142949.jpg?enhanced';
+	import d173 from '$lib/images/birds/2026/11/2026-11-11-143031.jpg?enhanced';
+	import d174 from '$lib/images/birds/2026/11/2026-11-11-143124.jpg?enhanced';
+	import d175 from '$lib/images/birds/2026/11/2026-11-11-143153.jpg?enhanced';
+	import d176 from '$lib/images/birds/2026/11/2026-11-11-143249.jpg?enhanced';
 
 	export const imagesArray = [
 		// DUCKS
@@ -677,8 +682,24 @@
 				caption: '<strong>Trumpeter Swans</strong> <br/> Newell County, Alberta. October, 2026'
 			},
 			{
-				image: d114,
-				caption: '<strong>Trumpeter Swans</strong> <br/> Newell County, Alberta. October, 2026'
+				image: d172,
+				caption: '<strong>Trumpeter Swans</strong> <br/> Lacombe County, Alberta. October, 2026'
+			},
+			{
+				image: d173,
+				caption: '<strong>Trumpeter Swan</strong> <br/> Lacombe, Alberta. November, 2026'
+			},
+			{
+				image: d174,
+				caption: '<strong>Trumpeter Swans</strong> <br/> Lacombe, Alberta. November, 2026'
+			},
+			{
+				image: d175,
+				caption: '<strong>Trumpeter Swans</strong> <br/> Lacombe, Alberta. November, 2026'
+			},
+			{
+				image: d176,
+				caption: '<strong>Trumpeter Swans</strong> <br/> Lacombe, Alberta. November, 2026'
 			}
 		],
 		[
