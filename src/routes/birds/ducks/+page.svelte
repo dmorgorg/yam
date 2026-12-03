@@ -165,6 +165,9 @@
 	import d163 from '$lib/images/birds/2026/11/2026-11-02-151013.jpg?enhanced';
 	import d164 from '$lib/images/birds/2026/11/2026-11-02-151110.jpg?enhanced';
 	import d165 from '$lib/images/birds/2026/11/2026-11-02-151124.jpg?enhanced';
+	import d166 from '$lib/images/birds/2026/11/2026-11-06-163226.jpg?enhanced';
+	import d167 from '$lib/images/birds/2026/11/2026-11-06-163459.jpg?enhanced';
+	import d168 from '$lib/images/birds/2026/11/2026-11-07-172005.jpg?enhanced';
 
 	export const imagesArray = [
 		// DUCKS
@@ -774,6 +777,19 @@
 				image: d71,
 				caption:
 					'<strong>Canada Geese</strong> (on patrol?)<br/>Erskine Lake, Alberta. September, 2026'
+			},
+			{
+				image: d167,
+				caption:
+					'More <strong>Canada Geese</strong> on patrol.<br/>Cypress County, Alberta. November, 2026'
+			},
+			{
+				image: d166,
+				caption: 'More <strong>Canada Geese</strong>.<br/>Cypress County, Alberta. November, 2026'
+			},
+			{
+				image: d168,
+				caption: 'More <strong>Canada Geese</strong>.<br/> Alberta. November, 2026'
 			}
 		],
 		// GREATER WHITE-FRONTED GOOSE
