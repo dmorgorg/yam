@@ -46,7 +46,7 @@
 	}
 	.caption {
 		font-family: 'text';
-		font-size: clamp(15px, 1.75vw, 24px);
+		font-size: clamp(15px, 1.3275vw, 24px);
 		line-height: 1.2;
 		margin-block: 0.5em;
 		text-align: center;

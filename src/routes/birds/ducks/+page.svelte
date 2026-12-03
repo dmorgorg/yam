@@ -159,6 +159,12 @@
 	import d157 from '$lib/images/birds/2026/10/2026-10-28-161237.jpg?enhanced';
 	import d158 from '$lib/images/birds/2026/10/2026-10-28-161242.jpg?enhanced';
 	import d159 from '$lib/images/birds/2026/10/2026-10-28-161244.jpg?enhanced';
+	import d160 from '$lib/images/birds/2026/11/2026-11-02-150327.jpg?enhanced';
+	import d161 from '$lib/images/birds/2026/11/2026-11-02-150648.jpg?enhanced';
+	import d162 from '$lib/images/birds/2026/11/2026-11-02-150754.jpg?enhanced';
+	import d163 from '$lib/images/birds/2026/11/2026-11-02-151013.jpg?enhanced';
+	import d164 from '$lib/images/birds/2026/11/2026-11-02-151110.jpg?enhanced';
+	import d165 from '$lib/images/birds/2026/11/2026-11-02-151124.jpg?enhanced';
 
 	export const imagesArray = [
 		// DUCKS
@@ -535,6 +541,14 @@
 			{
 				image: d154,
 				caption: '<strong>Green-winged Teals</strong> <br/>Weed Lake, Alberta. October 2026'
+			},
+			{
+				image: d164,
+				caption: '<strong>Green-winged Teals</strong> <br/>Cypress County, Alberta. November 2026'
+			},
+			{
+				image: d165,
+				caption: '<strong>Green-winged Teals</strong> <br/>Cypress County, Alberta. November 2026'
 			}
 		],
 		// AMERICAN WIGEON
@@ -696,6 +710,25 @@
 				image: d141,
 				caption:
 					'<strong>Tundra Swans</strong> <br/> Kitsim Reservoir, Newell County, Alberta. October, 2026'
+			},
+			{
+				image: d160,
+				caption:
+					'<strong>Tundra Swans</strong> with Canada Geese <br/> Cypress County, Alberta. November, 2026'
+			},
+			{
+				image: d161,
+				caption:
+					'<strong>Tundra Swans</strong> with Canada Geese <br/> Cypress County, Alberta. November, 2026'
+			},
+			{
+				image: d162,
+				caption:
+					'<strong>Tundra Swan</strong> with Canada Geese <br/> Cypress County, Alberta. November, 2026'
+			},
+			{
+				image: d163,
+				caption: '<strong>Tundra Swans</strong><br/> Cypress County, Alberta. November, 2026'
 			}
 		],
 

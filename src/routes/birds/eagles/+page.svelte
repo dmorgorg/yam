@@ -9,6 +9,7 @@
 	import h07 from '$lib/images/birds/2026/10/2026-10-04-143719.jpg?enhanced';
 	import h08 from '$lib/images/birds/2026/10/2026-10-05-153425.jpg?enhanced';
 	import h09 from '$lib/images/birds/2026/10/2026-10-28-154632.jpg?enhanced';
+	import h10 from '$lib/images/birds/2026/11/2026-11-04-165841.jpg?enhanced';
 
 	export const imagesArray = [
 		// BALD EAGLE
@@ -35,6 +36,10 @@
 				image: h09,
 				caption:
 					'<strong>Rough-Legged Hawk</strong>. <br/>Kitsim Reservoir, Newell County, Alberta. October, 2026.'
+			},
+			{
+				image: h10,
+				caption: '<strong>Rough-Legged Hawk</strong>. <br/>Cypress County, Alberta. November, 2026.'
 			}
 		],
 		// SWAINSON'S HAWK
