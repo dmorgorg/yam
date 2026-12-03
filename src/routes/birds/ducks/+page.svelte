@@ -168,6 +168,9 @@
 	import d166 from '$lib/images/birds/2026/11/2026-11-06-163226.jpg?enhanced';
 	import d167 from '$lib/images/birds/2026/11/2026-11-06-163459.jpg?enhanced';
 	import d168 from '$lib/images/birds/2026/11/2026-11-07-172005.jpg?enhanced';
+	import d169 from '$lib/images/birds/2026/11/2026-11-09-171612.jpg?enhanced';
+	import d170 from '$lib/images/birds/2026/11/2026-11-09-171652.jpg?enhanced';
+	import d171 from '$lib/images/birds/2026/11/2026-11-09-171715.jpg?enhanced';
 
 	export const imagesArray = [
 		// DUCKS
@@ -348,6 +351,21 @@
 				image: d23,
 				caption:
 					'<strong>Common Merganser</strong>s <br/>Lafarge Meadows, Calgary, Alberta. August, 2026'
+			},
+			{
+				image: d169,
+				caption:
+					'<strong>Common Mergansers</strong>s <br/>Inglewood Bird Sanctuary, Calgary, Alberta. November, 2026'
+			},
+			{
+				image: d170,
+				caption:
+					'<strong>Common Mergansers</strong>s <br/>Inglewood Bird Sanctuary, Calgary, Alberta. November, 2026'
+			},
+			{
+				image: d171,
+				caption:
+					'<strong>Common Mergansers</strong>s <br/>Inglewood Bird Sanctuary, Calgary, Alberta. November, 2026'
 			}
 		],
 		// RED-BREASTED MERGANSER
