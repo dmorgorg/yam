@@ -4,6 +4,9 @@
 	import d02 from '$lib/images/birds/2026/10/2026-10-08-155355.jpg?enhanced';
 	import d03 from '$lib/images/birds/2026/10/2026-10-09-085456.jpg?enhanced';
 	import d04 from '$lib/images/birds/2026/10/2026-10-09-085154.jpg?enhanced';
+	import d05 from '$lib/images/birds/2026/11/2026-11-13-164246.jpg?enhanced';
+	import d06 from '$lib/images/birds/2026/11/2026-11-13-164256.jpg?enhanced';
+	import d07 from '$lib/images/birds/2026/11/2026-11-13-165408.jpg?enhanced';
 
 	export const imagesArray = [
 		[
@@ -26,6 +29,20 @@
 				image: d03,
 				caption:
 					'<strong>Mourning Dove</strong>. <br/>Kinbrook Island Provincial Park, Alberta. October 2026'
+			}
+		],
+		[
+			{
+				image: d05,
+				caption: '<strong>Rock Pigeon</strong>. <br/>Carburn Park, Calgary, Alberta. November 2026'
+			},
+			{
+				image: d06,
+				caption: '<strong>Rock Pigeon</strong>. <br/>Carburn Park, Calgary, Alberta. November 2026'
+			},
+			{
+				image: d07,
+				caption: '<strong>Rock Pigeons</strong>. <br/>Carburn Park, Calgary, Alberta. November 2026'
 			}
 		]
 	];
