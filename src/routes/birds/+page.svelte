@@ -24,6 +24,7 @@
 	import lark from '$lib/images/birds/2026/10/2026-10-02-173138-1.jpg?enhanced';
 	import loon from '$lib/images/birds/2026/10/2026-10-04-143041.jpg?enhanced';
 	import magpie from '$lib/images/birds/2026/09/2026-09-02-173136-PR.jpg?enhanced';
+	import nuthatch from '$lib/images/birds/2026/12/2026-12-05-160556-5.jpg?enhanced';
 	import owl from '$lib/images/birds/2010s/2020-07-26-145608-1.jpg?enhanced';
 	import osprey from '$lib/images/birds/2026/08/2026-08-17-170311-PR.jpg?enhanced';
 	import parakeet from '$lib/images/birds/2024/2024-01-19-032700-PR.jpg?enhanced';
@@ -152,6 +153,12 @@
 			<div class="photo-link">
 				<enhanced:img src={lark} alt="lark" />
 				Larks ({count.larks})
+			</div>
+		</a>
+		<a href="/birds/nuthatches">
+			<div class="photo-link">
+				<enhanced:img src={nuthatch} alt="nuthatch" />
+				Nuthatches ({count.nuthatches})
 			</div>
 		</a>
 
