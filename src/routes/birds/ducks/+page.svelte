@@ -182,6 +182,11 @@
 	import d180 from '$lib/images/birds/2026/11/2026-11-12-154044.jpg?enhanced';
 	import d181 from '$lib/images/birds/2026/11/2026-11-13-152616.jpg?enhanced';
 	import d182 from '$lib/images/birds/2026/11/2026-11-13-161438.jpg?enhanced';
+	import d183 from '$lib/images/birds/2026/11/2026-11-14-142015.jpg?enhanced';
+	import d184 from '$lib/images/birds/2026/11/2026-11-14-142100.jpg?enhanced';
+	import d185 from '$lib/images/birds/2026/11/2026-11-14-142125.jpg?enhanced';
+	import d186 from '$lib/images/birds/2026/11/2026-11-14-1422223.jpg?enhanced';
+	import d187 from '$lib/images/birds/2026/11/2026-11-14-1422339.jpg?enhanced';
 
 	export const imagesArray = [
 		// DUCKS
@@ -464,6 +469,31 @@
 			},
 			{
 				image: d180,
+				caption:
+					'Non-breeding male <strong>Ring-necked Duck</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
+			},
+			{
+				image: d183,
+				caption:
+					'Non-breeding male <strong>Ring-necked Duck</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
+			},
+			{
+				image: d184,
+				caption:
+					'Non-breeding male <strong>Ring-necked Duck</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
+			},
+			{
+				image: d185,
+				caption:
+					'Non-breeding male <strong>Ring-necked Duck</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
+			},
+			{
+				image: d186,
+				caption:
+					'Non-breeding male <strong>Ring-necked Duck</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
+			},
+			{
+				image: d187,
 				caption:
 					'Non-breeding male <strong>Ring-necked Duck</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
 			}
