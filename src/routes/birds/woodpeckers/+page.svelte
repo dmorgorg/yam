@@ -7,8 +7,42 @@
 	import w05 from '$lib/images/birds/2026/08/2026-08-12-175455-PR.jpg?enhanced';
 	import w06 from '$lib/images/birds/2026/08/2026-08-12-175455-PR.jpg?enhanced';
 	import w07 from '$lib/images/birds/2026/09/2026-09-18-130242.jpg?enhanced';
+	import w08 from '$lib/images/birds/2026/11/2026-11-12-163719.jpg?enhanced';
+	import w09 from '$lib/images/birds/2026/12/2026-12-05-165501-2.jpg?enhanced';
+	import w10 from '$lib/images/birds/2026/12/2026-12-05-165622.jpg?enhanced';
+	import w11 from '$lib/images/birds/2026/12/2026-12-05-165638.jpg?enhanced';
+	import w12 from '$lib/images/birds/2026/12/2026-12-05-165642.jpg?enhanced';
 
 	export const imagesArray = [
+		[
+			{
+				image: w09,
+				caption:
+					'<strong>Depileated Woodpecker</strong>. <br/>Griffith Woods Park, Calgary, Alberta. December, 2026'
+			},
+			{
+				image: w10,
+				caption:
+					'<strong>Depileated Woodpecker</strong>. <br/>Griffith Woods Park, Calgary, Alberta. December, 2026'
+			},
+			{
+				image: w11,
+				caption:
+					'<strong>Depileated Woodpecker</strong>. <br/>Griffith Woods Park, Calgary, Alberta. December, 2026'
+			},
+			{
+				image: w12,
+				caption:
+					'<strong>Depileated Woodpecker</strong>. <br/>Griffith Woods Park, Calgary, Alberta. December, 2026'
+			}
+		],
+		[
+			{
+				image: w08,
+				caption:
+					'<strong>Downy Woodpecker</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
+			}
+		],
 		[
 			{
 				image: w02,

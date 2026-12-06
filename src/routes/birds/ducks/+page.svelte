@@ -179,6 +179,7 @@
 	import d177 from '$lib/images/birds/2026/11/2026-11-12-153850.jpg?enhanced';
 	import d178 from '$lib/images/birds/2026/11/2026-11-12-154313.jpg?enhanced';
 	import d179 from '$lib/images/birds/2026/11/2026-11-12-154359.jpg?enhanced';
+	import d180 from '$lib/images/birds/2026/11/2026-11-12-154044.jpg?enhanced';
 
 	export const imagesArray = [
 		// DUCKS
@@ -448,6 +449,11 @@
 			{
 				image: d121,
 				caption: '<strong>Ring-necked Ducks</strong>. <br/>County Newell, Alberta. October, 2026'
+			},
+			{
+				image: d180,
+				caption:
+					'Non-breeding male <strong>Ring-necked Ducks</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
 			}
 		],
 		// RUDDY DUCK
