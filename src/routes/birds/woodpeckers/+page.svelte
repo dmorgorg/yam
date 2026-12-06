@@ -16,28 +16,6 @@
 	export const imagesArray = [
 		[
 			{
-				image: w09,
-				caption:
-					'<strong>Depileated Woodpecker</strong>. <br/>Griffith Woods Park, Calgary, Alberta. December, 2026'
-			},
-			{
-				image: w10,
-				caption:
-					'<strong>Depileated Woodpecker</strong>. <br/>Griffith Woods Park, Calgary, Alberta. December, 2026'
-			},
-			{
-				image: w11,
-				caption:
-					'<strong>Depileated Woodpecker</strong>. <br/>Griffith Woods Park, Calgary, Alberta. December, 2026'
-			},
-			{
-				image: w12,
-				caption:
-					'<strong>Depileated Woodpecker</strong>. <br/>Griffith Woods Park, Calgary, Alberta. December, 2026'
-			}
-		],
-		[
-			{
 				image: w08,
 				caption:
 					'<strong>Downy Woodpecker</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
@@ -64,6 +42,29 @@
 				image: w01,
 				caption:
 					"<strong>Northern Flicker</strong>. <br/>This guy would advertise his presence to the neighbourhood by 'pecking' rapidly on the vent. What female could resist?<br/>Calgary, Alberta. April, 2026"
+			}
+		],
+		[
+			{
+				image: w10,
+				caption:
+					'<strong>Pileated Woodpecker</strong>. <br/>Griffith Woods Park, Calgary, Alberta. December, 2026'
+			},
+			{
+				image: w09,
+				caption:
+					'<strong>Pileated Woodpecker</strong>. <br/>Griffith Woods Park, Calgary, Alberta. December, 2026'
+			},
+
+			{
+				image: w11,
+				caption:
+					'<strong>Pileated Woodpecker</strong>. <br/>Griffith Woods Park, Calgary, Alberta. December, 2026'
+			},
+			{
+				image: w12,
+				caption:
+					'<strong>Pileated Woodpecker</strong>. <br/>Griffith Woods Park, Calgary, Alberta. December, 2026'
 			}
 		],
 		[
