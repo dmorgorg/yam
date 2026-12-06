@@ -5,6 +5,7 @@
 	import ch03 from '$lib/images/birds/2026/12/2026-12-01-152550.jpg?enhanced';
 	import ch04 from '$lib/images/birds/2026/12/2026-12-01-152525.jpg?enhanced';
 	import ch05 from '$lib/images/birds/2026/12/2026-12-01-152526.jpg?enhanced';
+	import ch06 from '$lib/images/birds/2026/12/2026-12-05-160541.jpg?enhanced';
 
 	export const imagesArray = [
 		[
@@ -22,6 +23,13 @@
 				image: ch03,
 				caption:
 					' <strong>Black-capped Chickadee</strong>. <br/>The Weaselhead, Calgary, Alberta. December, 2026'
+			}
+		],
+		[
+			{
+				image: ch06,
+				caption:
+					' <strong>Boreal Chickadee</strong>. <br/>Griffith Woods Park, Calgary, Alberta. December, 2026'
 			}
 		],
 		[

@@ -453,7 +453,7 @@
 			{
 				image: d180,
 				caption:
-					'Non-breeding male <strong>Ring-necked Ducks</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
+					'Non-breeding male <strong>Ring-necked Duck</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
 			}
 		],
 		// RUDDY DUCK
