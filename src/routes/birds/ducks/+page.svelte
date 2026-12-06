@@ -180,6 +180,8 @@
 	import d178 from '$lib/images/birds/2026/11/2026-11-12-154313.jpg?enhanced';
 	import d179 from '$lib/images/birds/2026/11/2026-11-12-154359.jpg?enhanced';
 	import d180 from '$lib/images/birds/2026/11/2026-11-12-154044.jpg?enhanced';
+	import d181 from '$lib/images/birds/2026/11/2026-11-13-152616.jpg?enhanced';
+	import d182 from '$lib/images/birds/2026/11/2026-11-13-161438.jpg?enhanced';
 
 	export const imagesArray = [
 		// DUCKS
@@ -205,6 +207,16 @@
 			{
 				image: d155,
 				caption: 'Immature <strong>Buffleheads</strong> <br/>Newell County, Alberta. October, 2026'
+			},
+			{
+				image: d181,
+				caption:
+					'Male (left) and female <strong>Buffleheads</strong> <br/>Carburn Park, Calgary, Alberta. December, 2026'
+			},
+			{
+				image: d182,
+				caption:
+					'Male <strong>Bufflehead</strong> <br/>Carburn Park, Calgary, Alberta. December, 2026'
 			}
 		],
 		// CANVASBACK
