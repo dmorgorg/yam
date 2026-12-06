@@ -194,6 +194,9 @@
 	import d192 from '$lib/images/birds/2026/11/2026-11-16-150158.jpg?enhanced';
 	import d193 from '$lib/images/birds/2026/11/2026-11-16-150648.jpg?enhanced';
 	import d194 from '$lib/images/birds/2026/11/2026-11-16-150735.jpg?enhanced';
+	import d195 from '$lib/images/birds/2026/11/2026-11-16-151123.jpg?enhanced';
+	import d196 from '$lib/images/birds/2026/11/2026-11-16-151153.jpg?enhanced';
+	import d197 from '$lib/images/birds/2026/11/2026-11-16-153048.jpg?enhanced';
 
 	export const imagesArray = [
 		// DUCKS
@@ -229,6 +232,11 @@
 				image: d182,
 				caption:
 					'Male <strong>Bufflehead</strong> <br/>Carburn Park, Calgary, Alberta. December, 2026'
+			},
+			{
+				image: d182,
+				caption:
+					'Female <strong>Bufflehead</strong> <br/>Elliston Lake, Calgary, Alberta. November, 2026'
 			}
 		],
 		// CANVASBACK
@@ -342,6 +350,16 @@
 			},
 			{
 				image: d194,
+				caption:
+					'Female <strong>Common Goldeneye</strong><br/>Elliston Lake, Calgary, Alberta. November, 2026'
+			},
+			{
+				image: d196,
+				caption:
+					'Adult pair of <strong>Common Goldeneyes</strong><br/>Elliston Lake, Calgary, Alberta. November, 2026'
+			},
+			{
+				image: d197,
 				caption:
 					'Female <strong>Common Goldeneye</strong><br/>Elliston Lake, Calgary, Alberta. November, 2026'
 			}
