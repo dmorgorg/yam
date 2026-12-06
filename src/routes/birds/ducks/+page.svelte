@@ -185,8 +185,8 @@
 	import d183 from '$lib/images/birds/2026/11/2026-11-14-142015.jpg?enhanced';
 	import d184 from '$lib/images/birds/2026/11/2026-11-14-142100.jpg?enhanced';
 	import d185 from '$lib/images/birds/2026/11/2026-11-14-142125.jpg?enhanced';
-	import d186 from '$lib/images/birds/2026/11/2026-11-14-1422223.jpg?enhanced';
-	import d187 from '$lib/images/birds/2026/11/2026-11-14-1422339.jpg?enhanced';
+	import d186 from '$lib/images/birds/2026/11/2026-11-14-142223.jpg?enhanced';
+	import d187 from '$lib/images/birds/2026/11/2026-11-14-142339.jpg?enhanced';
 
 	export const imagesArray = [
 		// DUCKS
