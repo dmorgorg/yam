@@ -3,7 +3,7 @@
 	import nh01 from '$lib/images/birds/2026/12/2026-12-05-160556-5.jpg?enhanced';
 	import nh02 from '$lib/images/birds/2026/12/2026-12-05-160557-2.jpg?enhanced';
 	import nh03 from '$lib/images/birds/2026/12/2026-12-05-155839.jpg?enhanced';
-	import nh04 from '$lib/images/birds/2026/12/2026-12-05-155922-1.jpg?enhanced';
+	import nh04 from '$lib/images/birds/2026/12/2026-12-05-155922.jpg?enhanced';
 	import nh05 from '$lib/images/birds/2026/11/2026-11-13-162227.jpg?enhanced';
 	import nh06 from '$lib/images/birds/2026/11/2026-11-13-162230.jpg?enhanced';
 	import nh07 from '$lib/images/birds/2026/11/2026-11-13-162308.jpg?enhanced';
