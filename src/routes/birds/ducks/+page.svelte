@@ -176,6 +176,9 @@
 	import d174 from '$lib/images/birds/2026/11/2026-11-11-143124.jpg?enhanced';
 	import d175 from '$lib/images/birds/2026/11/2026-11-11-143153.jpg?enhanced';
 	import d176 from '$lib/images/birds/2026/11/2026-11-11-143249.jpg?enhanced';
+	import d177 from '$lib/images/birds/2026/11/2026-11-12-153850.jpg?enhanced';
+	import d178 from '$lib/images/birds/2026/11/2026-11-12-154313.jpg?enhanced';
+	import d179 from '$lib/images/birds/2026/11/2026-11-12-154359.jpg?enhanced';
 
 	export const imagesArray = [
 		// DUCKS
@@ -582,6 +585,21 @@
 			{
 				image: d86,
 				caption: '<strong>American Wigeons</strong> <br/>Three Hills, Alberta. September, 2026'
+			},
+			{
+				image: d177,
+				caption:
+					'<strong>American Wigeons</strong> <br/>Carburn Park, Calgary, Alberta. November, 2026'
+			},
+			{
+				image: d178,
+				caption:
+					'Male <strong>American Wigeon</strong> <br/>Carburn Park, Calgary, Alberta. November, 2026'
+			},
+			{
+				image: d179,
+				caption:
+					'Female <strong>American Wigeon</strong> <br/>Carburn Park, Calgary, Alberta. November, 2026'
 			}
 		],
 		// WOOD DUCK
