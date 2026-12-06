@@ -19,6 +19,9 @@
 	import g17 from '$lib/images/birds/2026/09/2026-09-13-150009-PR.jpg?enhanced';
 	import g18 from '$lib/images/birds/2026/09/2026-09-13-150027-1-PR.jpg?enhanced';
 	import g19 from '$lib/images/birds/2026/10/2026-10-13-163719.jpg?enhanced';
+	import g20 from '$lib/images/birds/2026/11/2026-11-16-154902.jpg?enhanced';
+	import g21 from '$lib/images/birds/2026/11/2026-11-16-154954.jpg?enhanced';
+	import g22 from '$lib/images/birds/2026/11/2026-11-16-155055.jpg?enhanced';
 
 	export const imagesArray = [
 		// BONAPARTE'S GULL
@@ -71,9 +74,24 @@
 				caption: '<strong>Ring-billed Gull</strong> <br/>Red Deer, Alberta. September, 2026'
 			},
 			{
-				image: g18,
+				image: g19,
 				caption:
 					'Immature <strong>Ring-billed Gull</strong> <br/>Badger Lake Reservoir, Newell County, Alberta. September, 2026'
+			},
+			{
+				image: g20,
+				caption:
+					'<strong>Ring-billed Gulls</strong> awaiting the demise of an American Coot apparently trapped in the ice.<br/>Elliston Lake, Calgary, Alberta. November, 2026'
+			},
+			{
+				image: g21,
+				caption:
+					'<strong>Ring-billed Gulls</strong>.<br/>Elliston Lake, Calgary, Alberta. November, 2026'
+			},
+			{
+				image: g22,
+				caption:
+					'<strong>Ring-billed Gulls</strong>.<br/>Elliston Lake, Calgary, Alberta. November, 2026'
 			}
 		],
 		// sABINE'S GULL
