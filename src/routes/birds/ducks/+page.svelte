@@ -187,6 +187,8 @@
 	import d185 from '$lib/images/birds/2026/11/2026-11-14-142125.jpg?enhanced';
 	import d186 from '$lib/images/birds/2026/11/2026-11-14-142223.jpg?enhanced';
 	import d187 from '$lib/images/birds/2026/11/2026-11-14-142339.jpg?enhanced';
+	import d188 from '$lib/images/birds/2026/11/2026-11-14-142251.jpg?enhanced';
+	import d189 from '$lib/images/birds/2026/11/2026-11-15-143809.jpg?enhanced';
 
 	export const imagesArray = [
 		// DUCKS
@@ -394,6 +396,14 @@
 					'<strong>Common Mergansers</strong>s <br/>Inglewood Bird Sanctuary, Calgary, Alberta. November, 2026'
 			}
 		],
+		// HOODED MERGANSER
+		[
+			{
+				image: d188,
+				caption:
+					'<strong>Hooded Merganser</strong> with Ring-necked Duck <br/>Carburn Park, Calgary, Alberta. November, 2026'
+			}
+		],
 		// RED-BREASTED MERGANSER
 		[
 			{
@@ -441,6 +451,10 @@
 			{
 				image: d152,
 				caption: '<strong>Northern Pintail</strong>. <br/>Weed Lake, Alberta. October, 2026'
+			},
+			{
+				image: d189,
+				caption: '<strong>Northern Pintails</strong>. <br/>Weed Lake, Alberta. November, 2026'
 			}
 		],
 		// REDHEAD
@@ -475,22 +489,22 @@
 			{
 				image: d183,
 				caption:
-					'Non-breeding male <strong>Ring-necked Duck</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
+					'Breeding male <strong>Ring-necked Duck</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
 			},
 			{
 				image: d184,
 				caption:
-					'Non-breeding male <strong>Ring-necked Duck</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
+					'Female <strong>Ring-necked Duck</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
 			},
 			{
 				image: d185,
 				caption:
-					'Non-breeding male <strong>Ring-necked Duck</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
+					'Female <strong>Ring-necked Duck</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
 			},
 			{
 				image: d186,
 				caption:
-					'Non-breeding male <strong>Ring-necked Duck</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
+					'Female <strong>Ring-necked Duck</strong> with Hooded Merganser. <br/>Carburn Park, Calgary, Alberta. November, 2026'
 			},
 			{
 				image: d187,
