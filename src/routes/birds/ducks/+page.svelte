@@ -189,6 +189,11 @@
 	import d187 from '$lib/images/birds/2026/11/2026-11-14-142339.jpg?enhanced';
 	import d188 from '$lib/images/birds/2026/11/2026-11-14-142251.jpg?enhanced';
 	import d189 from '$lib/images/birds/2026/11/2026-11-15-143809.jpg?enhanced';
+	import d190 from '$lib/images/birds/2026/11/2026-11-15-153602.jpg?enhanced';
+	import d191 from '$lib/images/birds/2026/11/2026-11-15-153748.jpg?enhanced';
+	import d192 from '$lib/images/birds/2026/11/2026-11-16-150158.jpg?enhanced';
+	import d193 from '$lib/images/birds/2026/11/2026-11-16-150648.jpg?enhanced';
+	import d194 from '$lib/images/birds/2026/11/2026-11-16-150735.jpg?enhanced';
 
 	export const imagesArray = [
 		// DUCKS
@@ -328,6 +333,19 @@
 					"An adult male <strong>Barrow's Goldeneye</strong><br/>Kitsim Reservoir, Newell County, Alberta. October, 2026"
 			}
 		],
+		// COMMON GOLDENEYES
+		[
+			{
+				image: d192,
+				caption:
+					'Male <strong>Common Goldeneye</strong><br/>Elliston Lake, Calgary, Alberta. November, 2026'
+			},
+			{
+				image: d194,
+				caption:
+					'Female <strong>Common Goldeneye</strong><br/>Elliston Lake, Calgary, Alberta. November, 2026'
+			}
+		],
 
 		// MALLARD
 		[
@@ -401,7 +419,12 @@
 			{
 				image: d188,
 				caption:
-					'<strong>Hooded Merganser</strong> with Ring-necked Duck <br/>Carburn Park, Calgary, Alberta. November, 2026'
+					'Female <strong>Hooded Merganser</strong> (with Ring-Necked Duck) <br/>Carburn Park, Calgary, Alberta. November, 2026'
+			},
+			{
+				image: d192,
+				caption:
+					'Male <strong>Hooded Merganser</strong><br/>Elliston Lake, Calgary, Alberta. November, 2026'
 			}
 		],
 		// RED-BREASTED MERGANSER
@@ -539,6 +562,16 @@
 				image: d156,
 				caption:
 					'Female or immature <strong>Ruddy Duck</strong><br/>Kitsim Reservoir, Newell County, Alberta. October, 2026'
+			},
+			{
+				image: d190,
+				caption:
+					'Female or immature <strong>Ruddy Duck</strong><br/>Weed Lake, Alberta. November, 2026'
+			},
+			{
+				image: d191,
+				caption:
+					'Female or immature <strong>Ruddy Duck</strong><br/>Weed Lake, Alberta. November, 2026'
 			}
 		],
 		// LESSER SCAUP
