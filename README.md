@@ -29,6 +29,30 @@ npm run dev
 npm run dev -- --open
 ```
 
+## Image modal
+
+Use `ImageModal` with an array of objects whose `image` properties are imported
+with `?enhanced`. Bind the component and call `open(index)` from a thumbnail:
+
+```svelte
+<script>
+	import ImageModal from '$lib/components/ImageModal.svelte';
+	import photo from '$lib/images/birds/2026/08/2026-08-06-165118-PR.jpg?enhanced';
+
+	let imageModal = $state();
+	let title = 'American Avocet';
+	let imagesArray = [{ image: photo }];
+</script>
+
+{#each imagesArray as item, index}
+	<button aria-label="Enlarge photograph {index + 1}" onclick={() => imageModal.open(index)}>
+		<enhanced:img src={item.image} alt="" />
+	</button>
+{/each}
+
+<ImageModal bind:this={imageModal} {imagesArray} {title} />
+```
+
 ## Building
 
 To create a production version of your app:

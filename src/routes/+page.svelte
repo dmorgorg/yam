@@ -36,6 +36,13 @@
 					Jeannette Elisabeth Morgan (n&eacute;e&nbsp;Blanc) 14th&nbsp;July,&nbsp;1932 &ndash; 13th&nbsp;November,&nbsp;2024
 				</div>
 			</a>
+
+			<a href="/birdlist">
+				<div class="photo-link">
+					<enhanced:img src={homeJeannette} alt="where are you" />
+					My Bird List
+				</div>
+			</a>
 		</div>
 	</div>
 </div>
@@ -50,10 +57,8 @@
 		padding: 0;
 	} */
 
-	header {
-		/* background: pink; */
-		/* margin-bottom: 1em; */
-	}
+	/* header {
+	} */
 
 	.container {
 		display: flex;
@@ -62,7 +67,6 @@
 	}
 
 	.wrapper {
-		/* background: pink; */
 		flex: 1;
 		display: flex;
 		flex-direction: column;
@@ -74,9 +78,6 @@
 		justify-content: space-evenly;
 		width: 90%;
 		margin-inline: auto;
-		/* background: yellow; */
-		/* margin-top: 4em; */
-		/* border: 1px solid pink; */
 
 		a:link,
 		a:visited,
@@ -87,7 +88,6 @@
 
 		.photo-link {
 			font-family: 'text';
-			/* font-size: 80%; */
 			text-align: center;
 			width: 25vw;
 		}

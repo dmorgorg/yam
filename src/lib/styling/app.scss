@@ -1,14 +1,8 @@
-// *::-webkit-scrollbar {
-// 	background: yellow;
-// }
-
 html,
 body {
 	box-sizing: border-box;
 	margin: 0;
 	padding: 0;
-	font-size: 60px;
-	// font-size: 1vw;
 	font-size: clamp(12px, 1.325vw, 30px);
 }
 
@@ -29,7 +23,6 @@ html {
 	font-family: cordelius;
 	font-size: 275%;
 	font-weight: bold;
-	// height: 2em;
 	justify-content: space-between;
 	min-height: 2rem;
 	padding: 0.25em;
@@ -41,12 +34,10 @@ html {
 	display: flex;
 	flex-wrap: wrap;
 	justify-content: space-evenly;
-	/* background: pink; */
 	width: 90%;
 	margin-inline: auto;
 	margin-top: 3em;
 	gap: 1em;
-	/* border: 3px solid green; */
 
 	a:link,
 	a:visited,
@@ -57,7 +48,6 @@ html {
 
 	.photo-link {
 		font-family: 'text';
-		// font-size: 80%;
 		margin-bottom: 2em;
 		text-align: center;
 		width: 15em;
@@ -65,30 +55,50 @@ html {
 	}
 }
 
-// enhanced\:img {
-// 	box-shadow: 2px 2px 15px 5px #999;
-// 	height: auto;
-// 	width: 100%;
-// 	border: 2px solid black;
-// }
-
-.albumTitle {
-	position: absolute;
-	font-family: cordelius;
-	font-size: 150%;
-	font-weight: bold;
-	top: clamp(10px, 0.875vw, 25px);
-	left: 50%;
-	text-align: center;
-	transform: translate(-50%, 0);
-	width: 70%;
+.container {
+	display: flex;
+	flex-direction: column;
+	font-family: Verdana, Geneva, Tahoma, sans-serif;
+	font-family: text;
+	height: 100dvh;
+	overflow: hidden;
 }
 
-// .slider-container {
-// 	// background: pink;
-// 	// border: 2px solid red;
-// 	// font-size: 2.5rem;
-// 	// @media (max-width: 600px) {
-// 	// 	font-size: clamp(20px, 2vw, 48px);
-// 	// }
-// }
+.top-matter {
+	display: flex;
+	flex-shrink: 0;
+	font-size: 175%;
+	font-weight: bold;
+	justify-content: space-between;
+	margin-bottom: 0.5em;
+	text-align: left;
+	.title,
+	.bird-list {
+		font-size: clamp(16px, 1.75vw, 30px);
+		margin-top: 0;
+		padding-top: 0.5em;
+		text-decoration: underline;
+	}
+}
+
+.bird-list {
+	main {
+		// background: yellow;
+		align-items: center;
+		display: flex;
+		justify-content: space-around;
+		flex-wrap: wrap;
+		gap: 3em;
+		padding-inline: 5em;
+		overflow: auto;
+		scrollbar-gutter: stable;
+
+		.location {
+			font-size: 125%;
+			padding-top: 0.5em;
+		}
+		.filename {
+			font-family: Arial;
+		}
+	}
+}

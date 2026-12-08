@@ -1,0 +1,195 @@
+<script>
+	import { fly, scale } from 'svelte/transition';
+	import '$lib/fonts.css';
+
+	let { imagesArray, title } = $props();
+	let selectedIndex = $state(-1);
+	let previewVisible = $state(false);
+	let slideDirection = $state(0);
+	let dialog;
+	let previousButton = $state();
+	let nextButton = $state();
+
+	export function open(index) {
+		if (!Number.isInteger(index) || index < 0 || index >= imagesArray.length) {
+			throw new RangeError(`Invalid image index: ${index}`);
+		}
+
+		selectedIndex = index;
+		slideDirection = 0;
+		previewVisible = true;
+		dialog.showModal();
+	}
+
+	function changeImage(direction) {
+		slideDirection = direction;
+		selectedIndex = (selectedIndex + direction + imagesArray.length) % imagesArray.length;
+	}
+
+	function handleKeydown(event) {
+		if (!previewVisible || event.altKey || event.ctrlKey || event.metaKey) return;
+
+		if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+			event.preventDefault();
+			const direction = event.key === 'ArrowLeft' ? -1 : 1;
+			(direction === -1 ? previousButton : nextButton).focus({ preventScroll: true });
+			changeImage(direction);
+		}
+	}
+</script>
+
+<dialog
+	bind:this={dialog}
+	onkeydown={handleKeydown}
+	onclose={() => {
+		selectedIndex = -1;
+		previewVisible = false;
+	}}
+	oncancel={(event) => {
+		event.preventDefault();
+		previewVisible = false;
+	}}
+	aria-label="Enlarged photograph of {title}"
+>
+	{#if previewVisible}
+		<div
+			class="preview-container"
+			style:--max-image-width="{(80 * imagesArray[selectedIndex].image.img.w) /
+				imagesArray[selectedIndex].image.img.h}dvh"
+			onoutroend={() => dialog.close()}
+			transition:scale={{ start: 0.8, duration: 200 }}
+		>
+			<button class="close" aria-label="Close photograph" onclick={() => (previewVisible = false)}
+				>×</button
+			>
+			<button
+				class="arrow previous"
+				bind:this={previousButton}
+				aria-label="Previous photograph"
+				onclick={() => changeImage(-1)}>‹</button
+			>
+			<div
+				class="preview-stack"
+				style:aspect-ratio="{imagesArray[selectedIndex].image.img.w} / {imagesArray[selectedIndex]
+					.image.img.h}"
+			>
+				{#each imagesArray as img, index}
+					{#if selectedIndex === index}
+						<button
+							class="preview"
+							aria-label="Close photograph"
+							onclick={() => (previewVisible = false)}
+							in:fly={{ x: `${slideDirection * 100}%`, opacity: 1, duration: 300 }}
+							out:fly={{ x: `${-slideDirection * 100}%`, opacity: 1, duration: 300 }}
+						>
+							<enhanced:img src={img.image} sizes="90vw" alt={title} />
+						</button>
+					{/if}
+				{/each}
+			</div>
+			<button
+				class="arrow next"
+				bind:this={nextButton}
+				aria-label="Next photograph"
+				onclick={() => changeImage(1)}>›</button
+			>
+			<div class="image-count" aria-live="polite" aria-atomic="true">
+				{title} ({selectedIndex + 1}/{imagesArray.length})
+			</div>
+		</div>
+	{/if}
+</dialog>
+
+<style>
+	dialog {
+		width: 90vw;
+		max-width: 90vw;
+		padding: 0;
+		border: 0;
+		background: transparent;
+		text-align: center;
+		overflow: visible;
+	}
+
+	dialog::backdrop {
+		background: rgb(0 0 0 / 75%);
+	}
+
+	.close,
+	.arrow {
+		position: absolute;
+		z-index: 1;
+		padding: 0.25em 0.5em;
+		border: 0;
+		background: #fff;
+		color: #000;
+		font-size: 1.5rem;
+		line-height: 1;
+		cursor: pointer;
+	}
+
+	.close {
+		top: 0;
+		right: 0;
+		transform: translate(50%, -50%);
+	}
+
+	.arrow {
+		top: 50%;
+	}
+
+	.previous {
+		left: 0;
+		transform: translate(-50%, -50%);
+	}
+
+	.next {
+		right: 0;
+		transform: translate(50%, -50%);
+	}
+
+	.preview-container {
+		position: relative;
+		display: inline-block;
+		width: min(90vw, var(--max-image-width));
+		line-height: 0;
+	}
+
+	.preview-stack {
+		display: grid;
+		grid-template-rows: minmax(0, 1fr);
+		overflow: hidden;
+	}
+
+	.image-count {
+		position: absolute;
+		top: 100%;
+		left: 50%;
+		transform: translateX(-50%);
+		margin-top: 0.5em;
+		color: white;
+		font-family: cordelius;
+		font-weight: bold;
+		line-height: 1;
+	}
+
+	.preview {
+		grid-area: 1 / 1;
+		align-self: center;
+		width: 100%;
+		height: 100%;
+		min-height: 0;
+		padding: 0;
+		border: 0;
+		background: transparent;
+		cursor: zoom-out;
+
+		enhanced\:img {
+			display: block;
+			width: 100%;
+			height: 100%;
+			object-fit: contain;
+			filter: drop-shadow(0 0 0.5em grey);
+		}
+	}
+</style>

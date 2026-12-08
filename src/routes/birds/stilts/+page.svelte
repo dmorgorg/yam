@@ -1,5 +1,4 @@
 <script module>
-	// american coot
 	import s01 from '$lib/images/birds/2026/08/2026-08-03-164608-PR.jpg?enhanced';
 	import s02 from '$lib/images/birds/2026/08/2026-08-07-170550-PR.jpg?enhanced';
 	import s03 from '$lib/images/birds/2026/08/2026-08-06-165118-PR.jpg?enhanced';
@@ -100,9 +99,9 @@
 		bottom: 0em;
 		right: 0.75em;
 	}
-	.bird-type {
-		font-size: clamp(12px, 2vw, 20px);
+	/* .bird-type {
+		font-size: clamp(16px, 2vw, 36px);
 		margin-top: 0.25em;
 		text-decoration: underline;
-	}
+	} */
 </style>

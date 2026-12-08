@@ -3,7 +3,6 @@ body {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  font-size: 60px;
   font-size: clamp(12px, 1.325vw, 30px);
 }
 
@@ -33,12 +32,10 @@ html {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-evenly;
-  /* background: pink; */
   width: 90%;
   margin-inline: auto;
   margin-top: 3em;
   gap: 1em;
-  /* border: 3px solid green; */
 }
 .bird-type-page-links a:link,
 .bird-type-page-links a:visited,
@@ -54,14 +51,46 @@ html {
   max-width: 16em;
 }
 
-.albumTitle {
-  position: absolute;
-  font-family: cordelius;
-  font-size: 150%;
+.container {
+  display: flex;
+  flex-direction: column;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-family: text;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.top-matter {
+  display: flex;
+  flex-shrink: 0;
+  font-size: 175%;
   font-weight: bold;
-  top: clamp(10px, 0.875vw, 25px);
-  left: 50%;
-  text-align: center;
-  transform: translate(-50%, 0);
-  width: 70%;
+  justify-content: space-between;
+  margin-bottom: 0.5em;
+  text-align: left;
+}
+.top-matter .title,
+.top-matter .bird-list {
+  font-size: clamp(16px, 1.75vw, 30px);
+  margin-top: 0;
+  padding-top: 0.5em;
+  text-decoration: underline;
+}
+
+.bird-list main {
+  align-items: center;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 3em;
+  padding-inline: 5em;
+  overflow: auto;
+  scrollbar-gutter: stable;
+}
+.bird-list main .location {
+  font-size: 125%;
+  padding-top: 0.5em;
+}
+.bird-list main .filename {
+  font-family: Arial;
 }/*# sourceMappingURL=app.css.map */

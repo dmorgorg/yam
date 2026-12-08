@@ -3,20 +3,20 @@
 	import Spacer from '$lib/components/Spacer.svelte';
 	import '$lib/styling/app.css';
 
-	let title = 'My List';
+	let title = 'My Bird List';
 </script>
 
-<div class="container">
+<div class="container bird-list">
 	<div class="top-matter">
 		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked="true" />
-		<div class="title">{title}</div>
+		<div class="bird-type">{title}</div>
 		<Spacer fontSize="clamp(10px, 1.75vw, 20px)" />
 	</div>
 	<main>
 		<div class="lists">
 			<section class="alpha">
 				<ol>
-					<li>American Avocet</li>
+					<li><a href="./birdlist/americanAvocet">American Avocet</a></li>
 					<li>American Coot</li>
 					<li>American Goldfinch</li>
 					<li>American Pipit</li>
@@ -116,7 +116,7 @@
 			</section>
 			<section class="spec">
 				<ol>
-					<li>Avocet, American</li>
+					<li><a href="./birdlist/americanAvocet">Avocet, American</a></li>
 					<li>Blackbird, Red-Winged</li>
 					<li>Blackbird, Yellow-Headed</li>
 					<li>Bluebird, Mountain</li>
@@ -219,14 +219,14 @@
 </div>
 
 <style>
-	.container {
+	/* .container {
 		display: flex;
 		flex-direction: column;
-		/* height: 100vh; */
+		font-family: Verdana, Geneva, Tahoma, sans-serif;
+		font-family: text;
 		height: 100dvh;
 		overflow: hidden;
-		/* background: yellow; */
-	}
+	} */
 	.top-matter {
 		display: flex;
 		flex-shrink: 0;
@@ -238,12 +238,11 @@
 		min-height: 2rem;
 		padding: 0.25em;
 		text-align: left;
-		.title {
+		/* .bird-type {
 			padding-top: 1em;
-		}
+		} */
 	}
 	main {
-		border: 1px solid black;
 		flex: 1;
 		min-height: 0;
 		overflow-y: auto;
