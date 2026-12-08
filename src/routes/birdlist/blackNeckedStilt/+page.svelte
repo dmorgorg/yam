@@ -4,34 +4,28 @@
 	import Spacer from '$lib/components/Spacer.svelte';
 	import '$lib/styling/app.css';
 
-	let title = 'American Avocet';
+	let title = 'Black-Necked Stilt';
 	let imageModal = $state();
 
-	import s03 from '$lib/images/birds/2026/08/2026-08-06-165118-PR.jpg?enhanced';
-	import s04 from '$lib/images/birds/2026/08/2026-08-06-165313-PR.jpg?enhanced';
-	import s05 from '$lib/images/birds/2026/08/2026-08-06-165333-PR.jpg?enhanced';
-	import s06 from '$lib/images/birds/2026/08/2026-08-14-180337-PR.jpg?enhanced';
+	import s01 from '$lib/images/birds/2026/08/2026-08-03-164608-PR.jpg?enhanced';
+	import s02 from '$lib/images/birds/2026/08/2026-08-07-170550-PR.jpg?enhanced';
+	import s07 from '$lib/images/birds/2026/08/2026-08-14-180317-PR.jpg?enhanced';
 
 	export const imagesArray = [
 		{
-			image: s03,
+			image: s01,
 			location: 'Weed Lake, Alberta.',
-			filename: '2026-08-06-165118-PR.jpg'
+			filename: '2026-08-03-164608-PR.jpg'
 		},
 		{
-			image: s05,
-			location: 'Weed Lake, Alberta.',
-			filename: '2026-08-06-165313-PR.jpg'
+			image: s02,
+			location: 'Frank Lake, Alberta.',
+			filename: '2026/08/2026-08-07-170550-PR.jpg'
 		},
 		{
-			image: s04,
+			image: s07,
 			location: 'Weed Lake, Alberta.',
-			filename: '2026-08-06-165333-PR.jpg'
-		},
-		{
-			image: s06,
-			location: 'Weed Lake, Alberta. ',
-			filename: '2026-08-14-180337-PR.jpg'
+			filename: '2026-08-14-180317-PR.jpg'
 		}
 	];
 </script>

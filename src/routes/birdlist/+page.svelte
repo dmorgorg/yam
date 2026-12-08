@@ -29,7 +29,7 @@
 					<li>Black-Bellied Plover</li>
 					<li>Black-Billed Magpie</li>
 					<li>Black-Capped Chickadee</li>
-					<li>Black-Necked Stilt</li>
+					<li><a href="/birdlist/blackNeckedStilt">Black-Necked Stilt</a></li>
 					<li>Blue Jay</li>
 					<li>Blue-Winged Teal</li>
 					<li>Bonaparte's Gull</li>
