@@ -30,93 +30,93 @@
 	export const imagesArray = [
 		{
 			image: c12,
-			location: 'Frank Lake, Alberta.',
+			caption: 'Frank Lake, Alberta.',
 			filename: '2026-08-07-175159-PR.jpg'
 		},
 		{
 			image: c01,
-			location: 'Frank Lake, Alberta.',
+			caption: 'Frank Lake, Alberta.',
 			filename: '2026-07-13-144412.jpg'
 		},
 		{
 			image: c05,
-			location: 'Frank Lake, Alberta.',
+			caption: 'Frank Lake, Alberta.',
 			filename: '2026-07-22-163242.jpg'
 		},
 		{
 			image: c11,
-			location: 'Frank Lake, Alberta.',
+			caption: 'Frank Lake, Alberta.',
 			filename: '2026-08-07-171239-PR.jpg'
 		},
 		{
 			image: c02,
-			location: 'Frank Lake, Alberta.',
+			caption: 'Frank Lake, Alberta.',
 			filename: '2026-07-13-144457-PR.jpg'
 		},
 		{
 			image: c09,
-			location: 'Bridlewood Wetlands, Calgary, Alberta.',
+			caption: 'Bridlewood Wetlands, Calgary, Alberta.',
 			filename: '2026-07-29-180634-PR.jpg'
 		},
 		{
 			image: c15,
-			location: 'Bridlewood Wetlands, Calgary, Alberta.',
+			caption: 'Bridlewood Wetlands, Calgary, Alberta.',
 			filename: '2026-07-29-180502-PR.jpg'
 		},
 		{
 			image: c03,
-			location: 'Frank Lake, Alberta.',
+			caption: 'Frank Lake, Alberta.',
 			filename: '2026-07-13-144543-PR.jpg'
 		},
 		{
 			image: c04,
-			location: 'Bridlewood Wetlands, Calgary.',
+			caption: 'Bridlewood Wetlands, Calgary.',
 			filename: '2026-07-29-193153-PR.jpg'
 		},
 		{
 			image: c13,
-			location: 'Bridlewood Wetlands, Calgary.',
+			caption: 'Bridlewood Wetlands, Calgary.',
 			filename: '2026-07-29-191057-PR.jpg'
 		},
 		{
 			image: c14,
-			location: 'Bridlewood Wetlands, Calgary.',
+			caption: 'Bridlewood Wetlands, Calgary.',
 			filename: '2026-07-29-193707-PR.jpg'
 		},
 		{
 			image: c16,
-			location: 'Bridlewood Wetlands, Calgary.',
+			caption: 'Bridlewood Wetlands, Calgary.',
 			filename: '2026-07-29-193440-PR.jpg'
 		},
 		{
 			image: c06,
-			location: 'Frank Lake, Alberta.',
+			caption: 'Frank Lake, Alberta.',
 			filename: '2026-07-22-165840.jpg'
 		},
 		{
 			image: c08,
-			location: 'Frank Lake, Alberta.',
+			caption: 'Frank Lake, Alberta.',
 			filename: '2026-07-22-182600.jpg'
 		},
 		{
 			image: c07,
-			location: 'Frank Lake, Alberta.',
+			caption: 'Frank Lake, Alberta.',
 			filename: '2026-07-22-170224.jpg'
 		},
 
 		{
 			image: c10,
-			location: 'Bridlewood Wetlands, Calgary, Alberta.',
+			caption: 'Bridlewood Wetlands, Calgary, Alberta.',
 			filename: '2026-07-29-182716-PR.jpg'
 		},
 		{
 			image: c17,
-			location: 'Badger Lake Reservoir, Newell County, Alberta.',
+			caption: 'Badger Lake Reservoir, Newell County, Alberta.',
 			filename: '2026-10-13-162631.jpg'
 		},
 		{
 			image: c18,
-			location: 'Newell County, Alberta.',
+			caption: 'Newell County, Alberta.',
 			filename: '2026-10-05-144311.jpg'
 		}
 	];
@@ -142,7 +142,7 @@
 						alt=""
 					/>
 				</button>
-				<div class="location">{@html img.location}</div>
+				<div class="caption">{@html img.caption}</div>
 				<div class="filename">{@html img.filename}</div>
 			</div>
 		{/each}

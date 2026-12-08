@@ -15,22 +15,22 @@
 	export const imagesArray = [
 		{
 			image: s03,
-			location: 'Weed Lake, Alberta.',
+			caption: 'Weed Lake, Alberta.',
 			filename: '2026-08-06-165118-PR.jpg'
 		},
 		{
 			image: s05,
-			location: 'Weed Lake, Alberta.',
+			caption: 'Weed Lake, Alberta.',
 			filename: '2026-08-06-165313-PR.jpg'
 		},
 		{
 			image: s04,
-			location: 'Weed Lake, Alberta.',
+			caption: 'Weed Lake, Alberta.',
 			filename: '2026-08-06-165333-PR.jpg'
 		},
 		{
 			image: s06,
-			location: 'Weed Lake, Alberta. ',
+			caption: 'Weed Lake, Alberta. ',
 			filename: '2026-08-14-180337-PR.jpg'
 		}
 	];
@@ -56,7 +56,7 @@
 						alt=""
 					/>
 				</button>
-				<div class="location">{@html img.location}</div>
+				<div class="caption">{@html img.caption}</div>
 				<div class="filename">{@html img.filename}</div>
 			</div>
 		{/each}
