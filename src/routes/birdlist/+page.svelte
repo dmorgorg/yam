@@ -17,7 +17,7 @@
 			<section class="alpha">
 				<ol>
 					<li><a href="./birdlist/americanAvocet">American Avocet</a></li>
-					<li>American Coot</li>
+					<li><a href="./birdlist/americanCoot">American Coot</a></li>
 					<li>American Goldfinch</li>
 					<li>American Pipit</li>
 					<li>American Robin</li>
@@ -125,7 +125,7 @@
 					<li>Chickadee, Black-Capped</li>
 					<li>Chickadee, Boreal</li>
 					<li>Chickadee, Mountain</li>
-					<li>Coot, American</li>
+					<li><a href="./birdlist/americanCoot">Coot, American</a></li>
 					<li>Cormorant, Double-Crested</li>
 					<li>Crane, Sandhill</li>
 					<li>Crane, Whooping</li>
@@ -197,7 +197,7 @@
 					<li>Sparrow, White-Crowned</li>
 					<li>Sparrow, White-Throated</li>
 					<li>Starling, European</li>
-					<li>Stilt, Black-Necked</li>
+					<li><a href="/birdlist/blackNeckedStilt">Stilt, Black-Necked</a></li>
 					<li>Swan, Trumpeter</li>
 					<li>Swan, Tundra</li>
 					<li>Teal, Blue-Winged</li>
