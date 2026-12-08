@@ -18,7 +18,7 @@
 				<ol>
 					<li><a href="./birdlist/americanAvocet">American Avocet</a></li>
 					<li><a href="./birdlist/americanCoot">American Coot</a></li>
-					<li>American Goldfinch</li>
+					<li><a href="./birdlist/americanGoldfinch">American Goldfinch</a></li>
 					<li>American Pipit</li>
 					<li>American Robin</li>
 					<li>American White Pelican</li>
@@ -83,7 +83,7 @@
 					<li>Red-Necked Grebe</li>
 					<li>Red-Winged Blackbird</li>
 					<li>Redhead</li>
-					<li>Redpoll</li>
+					<li><a href="/birdlist/redpoll">Redpoll</a></li>
 					<li>Ring-Billed Gull</li>
 					<li>Ring-Necked Duck</li>
 					<li>Rock Pigeon</li>
@@ -139,7 +139,7 @@
 					<li>Gadwall</li>
 					<li>Goldeneye, Barrow's</li>
 					<li>Goldeneye, Common</li>
-					<li>Goldfinch, American</li>
+					<li><a href="./birdlist/americanGoldfinch">Goldfinch, American</a></li>
 					<li>Goose, Canada</li>
 					<li>Goose, Greater White-Fronted</li>
 					<li>Goose, Snow</li>
@@ -183,7 +183,7 @@
 					<li>Plover, Black-Bellied</li>
 					<li>Raven, Common</li>
 					<li>Redhead</li>
-					<li>Redpoll</li>
+					<li><a href="/birdlist/redpoll">Redpoll</a></li>
 					<li>Robin, American</li>
 					<li>Sandpiper, Baird's</li>
 					<li>Sandpiper, Least</li>

@@ -11,7 +11,7 @@
 			{
 				image: f05,
 				caption:
-					'<strong>American Goldfinch</strong><br/> Inglewood Bird Sanctuary, Calgary. February, 2025'
+					'<strong>American Goldfinch</strong><br/> Inglewood Bird Sanctuary, Calgary. July, 2026'
 			}
 		],
 

@@ -2,7 +2,7 @@
 	// same values as HomeIcon, just a spacer to keep title centred
 	let { fontSize = '4vw', linked = false } = $props();
 	import '$lib/styling/app.css';
-	import '$lib/fonts.css';
+	import '$lib/styling/fonts.css';
 </script>
 
 <div class="home-icon cordelius" style="font-size:{fontSize};">YAMNUSKA</div>

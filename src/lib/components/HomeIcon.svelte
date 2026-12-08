@@ -1,7 +1,7 @@
 <script>
 	let { fontSize = '4vw', linked = false } = $props();
 	import '$lib/styling/app.css';
-	import '$lib/fonts.css';
+	import '$lib/styling/fonts.css';
 </script>
 
 {#if linked}

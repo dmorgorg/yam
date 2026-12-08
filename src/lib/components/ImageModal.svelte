@@ -1,6 +1,6 @@
 <script>
 	import { fly, scale } from 'svelte/transition';
-	import '$lib/fonts.css';
+	import '$lib/styling/fonts.css';
 
 	let { imagesArray, title } = $props();
 	let selectedIndex = $state(-1);
