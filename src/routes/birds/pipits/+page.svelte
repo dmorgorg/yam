@@ -1,5 +1,5 @@
 <script module>
-	// american coot
+	// american pipit
 	import p01 from '$lib/images/birds/2026/10/2026-10-03-152602.jpg?enhanced';
 	import p02 from '$lib/images/birds/2026/10/2026-10-03-152611.jpg?enhanced';
 

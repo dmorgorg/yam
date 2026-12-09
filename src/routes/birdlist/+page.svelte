@@ -19,9 +19,9 @@
 					<li><a href="./birdlist/americanAvocet">American Avocet</a></li>
 					<li><a href="./birdlist/americanCoot">American Coot</a></li>
 					<li><a href="./birdlist/americanGoldfinch">American Goldfinch</a></li>
-					<li>American Pipit</li>
-					<li>American Robin</li>
-					<li>American White Pelican</li>
+					<li><a href="./birdlist/americanPipit">American Pipit</a></li>
+					<li><a href="./birdlist/americanRobin">American Robin</a></li>
+					<li><a href="./birdlist/americanWhitePelican">American White Pelican</a></li>
 					<li>American Wigeon</li>
 					<li>Baird's Sandpiper</li>
 					<li>Bald Eagle</li>
@@ -67,7 +67,7 @@
 					<li>Lesser Yellowlegs</li>
 					<li>Long-Billed Dowitcher</li>
 					<li>Mallard</li>
-					<li>Mountain Bluebird</li>
+					<li><a href="/birdlist/mountainBluebird">Mountain Bluebird</a></li>
 					<li>Mountain Chickadee</li>
 					<li>Mourning Dove</li>
 					<li>Northern Flicker</li>
@@ -119,7 +119,7 @@
 					<li><a href="./birdlist/americanAvocet">Avocet, American</a></li>
 					<li>Blackbird, Red-Winged</li>
 					<li>Blackbird, Yellow-Headed</li>
-					<li>Bluebird, Mountain</li>
+					<li><a href="/birdlist/mountainBluebird">Bluebird, Mountain</a></li>
 					<li>Bufflehead</li>
 					<li>Canvasback</li>
 					<li>Chickadee, Black-Capped</li>
@@ -175,16 +175,16 @@
 					<li>Nuthatch, White-Breasted</li>
 					<li>Osprey</li>
 					<li>Owl, Great Horned</li>
-					<li>Pelican, American White</li>
+					<li><a href="./birdlist/americanWhitePelican">Pelican, American White</a></li>
 					<li>Phalarope, Wilson's</li>
 					<li>Pigeon, Rock</li>
 					<li>Pintail, Northern</li>
-					<li>Pipit, American</li>
+					<li><a href="./birdlist/americanPipit">Pipit, American</a></li>
 					<li>Plover, Black-Bellied</li>
 					<li>Raven, Common</li>
 					<li>Redhead</li>
 					<li><a href="/birdlist/redpoll">Redpoll</a></li>
-					<li>Robin, American</li>
+					<li><a href="./birdlist/americanRobin">Robin, American</a></li>
 					<li>Sandpiper, Baird's</li>
 					<li>Sandpiper, Least</li>
 					<li>Sandpiper, Solitary</li>

@@ -27,7 +27,14 @@
 	}
 
 	function handleKeydown(event) {
-		if (!previewVisible || event.altKey || event.ctrlKey || event.metaKey) return;
+		if (
+			!previewVisible ||
+			imagesArray.length <= 1 ||
+			event.altKey ||
+			event.ctrlKey ||
+			event.metaKey
+		)
+			return;
 
 		if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
 			event.preventDefault();
@@ -62,12 +69,14 @@
 			<button class="close" aria-label="Close photograph" onclick={() => (previewVisible = false)}
 				>×</button
 			>
-			<button
-				class="arrow previous"
-				bind:this={previousButton}
-				aria-label="Previous photograph"
-				onclick={() => changeImage(-1)}>‹</button
-			>
+			{#if imagesArray.length > 1}
+				<button
+					class="arrow previous"
+					bind:this={previousButton}
+					aria-label="Previous photograph"
+					onclick={() => changeImage(-1)}>‹</button
+				>
+			{/if}
 			<div
 				class="preview-stack"
 				style:aspect-ratio="{imagesArray[selectedIndex].image.img.w} / {imagesArray[selectedIndex]
@@ -87,12 +96,14 @@
 					{/if}
 				{/each}
 			</div>
-			<button
-				class="arrow next"
-				bind:this={nextButton}
-				aria-label="Next photograph"
-				onclick={() => changeImage(1)}>›</button
-			>
+			{#if imagesArray.length > 1}
+				<button
+					class="arrow next"
+					bind:this={nextButton}
+					aria-label="Next photograph"
+					onclick={() => changeImage(1)}>›</button
+				>
+			{/if}
 			<div class="image-count" aria-live="polite" aria-atomic="true">
 				{title} ({selectedIndex + 1}/{imagesArray.length})
 			</div>
@@ -112,7 +123,8 @@
 	}
 
 	dialog::backdrop {
-		background: rgb(0 0 0 / 75%);
+		background: rgb(0 0 0 / 95%);
+		background: black;
 	}
 
 	.close,
@@ -168,8 +180,8 @@
 		transform: translateX(-50%);
 		margin-top: 0.5em;
 		color: white;
-		font-family: cordelius;
-		font-weight: bold;
+		font-family: jost;
+		/* font-weight: bold; */
 		line-height: 1;
 	}
 

@@ -1,5 +1,5 @@
 <script module>
-	// american coot
+	// american white pelican
 	import p01 from '$lib/images/birds/2026/07/2026-07-13-150619-PR.jpg?enhanced';
 	import p02 from '$lib/images/birds/2026/07/2026-07-13-145801-PR.jpg?enhanced';
 	import p03 from '$lib/images/birds/2026/07/2026-07-29-183053-PR.jpg?enhanced';
