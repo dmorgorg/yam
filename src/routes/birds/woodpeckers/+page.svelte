@@ -12,11 +12,17 @@
 	import w10 from '$lib/images/birds/2026/12/2026-12-05-165622.jpg?enhanced';
 	import w11 from '$lib/images/birds/2026/12/2026-12-05-165638.jpg?enhanced';
 	import w12 from '$lib/images/birds/2026/12/2026-12-05-165642.jpg?enhanced';
+	import w13 from '$lib/images/birds/2026/11/2026-11-14-144317.jpg?enhanced';
 
 	export const imagesArray = [
 		[
 			{
 				image: w08,
+				caption:
+					'<strong>Downy Woodpecker</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
+			},
+			{
+				image: w13,
 				caption:
 					'<strong>Downy Woodpecker</strong>. <br/>Carburn Park, Calgary, Alberta. November, 2026'
 			}

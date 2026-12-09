@@ -3,25 +3,66 @@
 	import { count } from '$lib/data/counts.svelte.js';
 	let displayContent = $state(false);
 	let borderColor = $state('red');
+	let titleElement = $state();
+	let listElement = $state();
 	function toggleDisplay() {
 		displayContent = !displayContent;
 		borderColor = displayContent ? 'red' : 'blue';
 	}
+
+	function closeOnClick(event) {
+		if (displayContent && !event.composedPath().includes(titleElement)) {
+			displayContent = false;
+		}
+	}
+
+	$effect(() => {
+		if (!displayContent) return;
+
+		function preventBackgroundScroll(event) {
+			if (!event.composedPath().includes(listElement)) event.preventDefault();
+		}
+
+		window.addEventListener('wheel', preventBackgroundScroll, { passive: false });
+		window.addEventListener('touchmove', preventBackgroundScroll, { passive: false });
+
+		const previousStyles = [document.documentElement.style, document.body.style].map((style) => {
+			const overflow = style.getPropertyValue('overflow-y');
+			const priority = style.getPropertyPriority('overflow-y');
+			style.setProperty('overflow-y', 'hidden');
+			return { style, overflow, priority };
+		});
+
+		return () => {
+			window.removeEventListener('wheel', preventBackgroundScroll);
+			window.removeEventListener('touchmove', preventBackgroundScroll);
+			for (const { style, overflow, priority } of previousStyles) {
+				if (overflow) {
+					style.setProperty('overflow-y', overflow, priority);
+				} else {
+					style.removeProperty('overflow-y');
+				}
+			}
+		};
+	});
 </script>
+
+<svelte:window onclick={closeOnClick} />
 
 <!-- svelte-ignore a11y_no_static_element_interactions -->
 <!-- svelte-ignore a11y_click_events_have_key_events -->
-<div class="dropDown cordelius">
-	<div class="title" onclick={toggleDisplay}>
+<div class="dropDown cordelius" class:open={displayContent}>
+	<div class="title" bind:this={titleElement} onclick={toggleDisplay}>
 		<span>
 			{@html displayContent ? '&#9650;' : '&#9660;'}
 		</span>
-		Species:
+		Species:&nbsp; &nbsp;
 	</div>
 	{#if displayContent}
 		<!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
 		<ul
 			class="list"
+			bind:this={listElement}
 			transition:slide={{ duration: 1000, axis: 'y' }}
 			onclick={() => {
 				displayContent = false;
@@ -142,30 +183,56 @@
 	}
 	.dropDown {
 		cursor: pointer;
-		position: absolute;
+		position: fixed;
 		font-size: clamp(12px, 1.25vw, 20px);
-		padding-inline: 0.5em;
-		padding-block: 0.5em;
-		padding-left: 0;
-		right: 0.75em;
-		border-bottom-left-radius: 0.5vw;
+		padding: 0;
+		right: 0;
+		border-bottom-left-radius: 0.75vw;
+		border-top-left-radius: 0.5vw;
 		text-align: right;
-		background: white;
+
 		z-index: 10;
+		border: 1px solid transparent;
+		background-color: transparent;
+		transition:
+			background-color 1s,
+			border-color 1s;
+		width: 16em;
+		// max-height: calc(100vh - 2.75em);
+	}
+
+	.dropDown.open {
+		border-color: black;
+		background-color: #eee;
 	}
 
 	.title {
 		cursor: pointer;
+		font-family: cordelius;
 		font-size: 125%;
+		text-decoration: none;
 	}
 
 	.list {
-		background: white;
-		margin: 0;
-		padding-block: 0.5em;
-		padding-left: 1em;
+		// background: white;
+		// background: yellow;
+		border-bottom-left-radius: 0.75vw;
 		list-style-type: none;
+		margin: 0;
+
+		max-height: calc(100vh - 2.75em);
+		max-height: calc(100dvh - 2.75em);
+		overflow-y: auto;
+		// overscroll-behavior-y: contain;
+		padding-block: 0.5em;
+		padding-inline: 1em;
+		scrollbar-color: #888 transparent;
+		scrollbar-gutter: stable;
 		text-align: right;
+
+		&::-webkit-scrollbar-track {
+			background-color: transparent;
+		}
 	}
 	li {
 		margin-block: 0.5em;

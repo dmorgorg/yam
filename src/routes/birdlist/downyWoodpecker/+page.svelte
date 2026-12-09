@@ -7,11 +7,17 @@
 	let title = 'Downy Woodpecker';
 	let imageModal = $state();
 
-	import p1 from '$lib/images/birds/2026/11/2026-11-12-163719.jpg?enhanced';
+	import w1 from '$lib/images/birds/2026/11/2026-11-12-163719.jpg?enhanced';
+	import w2 from '$lib/images/birds/2026/11/2026-11-14-144317.jpg?enhanced';
 
 	export const imagesArray = [
 		{
-			image: p1,
+			image: w1,
+			caption: 'Carburn Park, Calgary, Alberta.',
+			filename: '2026-11-12-163719.jpg'
+		},
+		{
+			image: w2,
 			caption: 'Carburn Park, Calgary, Alberta.',
 			filename: '2026-11-12-163719.jpg'
 		}
