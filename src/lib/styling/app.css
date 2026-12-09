@@ -63,6 +63,7 @@ body {
 
 .bird-list main {
   overflow-y: auto;
+  padding-bottom: 2em;
 }
 .bird-list .lists {
   display: flex;
@@ -78,6 +79,7 @@ body {
   flex-wrap: wrap;
   gap: 5em;
   padding-inline: 5em;
+  margin-bottom: 2em;
   overflow: auto;
   scrollbar-gutter: stable;
   text-align: center;
@@ -100,11 +102,4 @@ body {
 }
 .bird-list-species-page main .filename {
   font-family: jost;
-}
-
-enhanced\:img {
-  border: 10px solid black;
-  box-shadow: 0 0 0.5em 0.15em grey;
-  height: auto;
-  width: 100%;
 }/*# sourceMappingURL=app.css.map */

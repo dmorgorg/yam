@@ -22,196 +22,196 @@
 					<li><a href="./birdlist/americanPipit">American Pipit</a></li>
 					<li><a href="./birdlist/americanRobin">American Robin</a></li>
 					<li><a href="./birdlist/americanWhitePelican">American White Pelican</a></li>
-					<li>American Wigeon</li>
-					<li>Baird's Sandpiper</li>
-					<li>Bald Eagle</li>
-					<li>Barrow's Goldeneye</li>
-					<li>Black-Bellied Plover</li>
-					<li>Black-Billed Magpie</li>
-					<li>Black-Capped Chickadee</li>
+					<li><a href="/birdlist/americanWigeon">American Wigeon</a></li>
+					<li><a href="/birdlist/bairdsSandpiper">Baird's Sandpiper</a></li>
+					<li><a href="/birdlist/baldEagle">Bald Eagle</a></li>
+					<li><a href="/birdlist/barrowsGoldeneye">Barrow's Goldeneye</a></li>
+					<li><a href="/birdlist/blackBelliedPlover">Black-Bellied Plover</a></li>
+					<li><a href="/birdlist/blackBilledMagpie">Black-Billed Magpie</a></li>
+					<li><a href="/birdlist/blackCappedChickadee">Black-Capped Chickadee</a></li>
 					<li><a href="/birdlist/blackNeckedStilt">Black-Necked Stilt</a></li>
-					<li>Blue Jay</li>
-					<li>Blue-Winged Teal</li>
-					<li>Bonaparte's Gull</li>
-					<li>Boreal Chickadee</li>
-					<li>Bufflehead</li>
-					<li>Canada Goose</li>
-					<li>Canvasback</li>
-					<li>Caspian Tern</li>
-					<li>Cedar Waxwing</li>
-					<li>Common Goldeneye</li>
-					<li>Common Grackle</li>
-					<li>Common Loon</li>
-					<li>Common Merganser</li>
-					<li>Common Raven</li>
-					<li>Cinnamon Teal</li>
-					<li>Dark-Eyed Junco</li>
-					<li>Double-Crested Cormorant</li>
-					<li>Downy Woodpecker</li>
-					<li>Eared Grebe</li>
-					<li>Eastern Kingbird</li>
-					<li>European Starling</li>
-					<li>Franklin's Gull</li>
-					<li>Gadwall</li>
-					<li>Great Blue Heron</li>
-					<li>Greater White-Fronted Goose</li>
-					<li>Greater Horned Owl</li>
-					<li>Greater Yellowlegs</li>
-					<li>Green-Winged Teal</li>
-					<li>Hooded Merganser</li>
-					<li>Horned Grebe</li>
-					<li>Horned Lark</li>
-					<li>Killdeer</li>
-					<li>Least Sandpiper</li>
-					<li>Lesser Scaup</li>
-					<li>Lesser Yellowlegs</li>
-					<li>Long-Billed Dowitcher</li>
-					<li>Mallard</li>
+					<li><a href="/birdlist/blueJay">Blue Jay</a></li>
+					<li><a href="/birdlist/blueWingedTeal">Blue-Winged Teal</a></li>
+					<li><a href="/birdlist/bonapartesGull">Bonaparte's Gull</a></li>
+					<li><a href="/birdlist/borealChickadee">Boreal Chickadee</a></li>
+					<li><a href="/birdlist/bufflehead">Bufflehead</a></li>
+					<li><a href="/birdlist/canadaGoose">Canada Goose</a></li>
+					<li><a href="/birdlist/canvasback">Canvasback</a></li>
+					<li><a href="/birdlist/caspianTern">Caspian Tern</a></li>
+					<li><a href="/birdlist/cedarWaxwing">Cedar Waxwing</a></li>
+					<li><a href="/birdlist/commonGoldeneye">Common Goldeneye</a></li>
+					<li><a href="/birdlist/commonGrackle">Common Grackle</a></li>
+					<li><a href="/birdlist/commonLoon">Common Loon</a></li>
+					<li><a href="/birdlist/commonMerganser">Common Merganser</a></li>
+					<li><a href="/birdlist/commonRaven">Common Raven</a></li>
+					<li><a href="/birdlist/cinnamonTeal">Cinnamon Teal</a></li>
+					<li><a href="/birdlist/darkEyedJunco">Dark-Eyed Junco</a></li>
+					<li><a href="/birdlist/doubleCrestedCormorant">Double-Crested Cormorant</a></li>
+					<li><a href="/birdlist/downyWoodpecker">Downy Woodpecker</a></li>
+					<li><a href="/birdlist/earedGrebe">Eared Grebe</a></li>
+					<li><a href="/birdlist/easternKingbird">Eastern Kingbird</a></li>
+					<li><a href="/birdlist/europeanStarling">European Starling</a></li>
+					<li><a href="/birdlist/franklinsGull">Franklin's Gull</a></li>
+					<li><a href="/birdlist/gadwall">Gadwall</a></li>
+					<li><a href="/birdlist/greatBlueHeron">Great Blue Heron</a></li>
+					<li><a href="/birdlist/greatHornedOwl">Great Horned Owl</a></li>
+					<li><a href="/birdlist/greaterWhiteFrontedGoose">Greater White-Fronted Goose</a></li>
+					<li><a href="/birdlist/greaterYellowlegs">Greater Yellowlegs</a></li>
+					<li><a href="/birdlist/greenWingedTeal">Green-Winged Teal</a></li>
+					<li><a href="/birdlist/hoodedMerganser">Hooded Merganser</a></li>
+					<li><a href="/birdlist/hornedGrebe">Horned Grebe</a></li>
+					<li><a href="/birdlist/hornedLark">Horned Lark</a></li>
+					<li><a href="/birdlist/killdeer">Killdeer</a></li>
+					<li><a href="/birdlist/leastSandpiper">Least Sandpiper</a></li>
+					<li><a href="/birdlist/lesserScaup">Lesser Scaup</a></li>
+					<li><a href="/birdlist/lesserYellowlegs">Lesser Yellowlegs</a></li>
+					<li><a href="/birdlist/longBilledDowitcher">Long-Billed Dowitcher</a></li>
+					<li><a href="/birdlist/mallard">Mallard</a></li>
 					<li><a href="/birdlist/mountainBluebird">Mountain Bluebird</a></li>
-					<li>Mountain Chickadee</li>
-					<li>Mourning Dove</li>
-					<li>Northern Flicker</li>
-					<li>Northern Harrier</li>
-					<li>Northern Pintail</li>
-					<li>Northern Shoveler</li>
-					<li>Northern Shrike</li>
-					<li>Osprey</li>
-					<li>Pied-Billed Grebe</li>
-					<li>Pileated Woodpecker</li>
-					<li>Red-Breasted Merganser</li>
-					<li>Red-Breasted Nuthatch</li>
-					<li>Red-Necked Grebe</li>
-					<li>Red-Winged Blackbird</li>
-					<li>Redhead</li>
+					<li><a href="/birdlist/mountainChickadee">Mountain Chickadee</a></li>
+					<li><a href="/birdlist/mourningDove">Mourning Dove</a></li>
+					<li><a href="/birdlist/northernFlicker">Northern Flicker</a></li>
+					<li><a href="/birdlist/northernHarrier">Northern Harrier</a></li>
+					<li><a href="/birdlist/northernPintail">Northern Pintail</a></li>
+					<li><a href="/birdlist/northernShoveler">Northern Shoveler</a></li>
+					<li><a href="/birdlist/northernShrike">Northern Shrike</a></li>
+					<li><a href="/birdlist/osprey">Osprey</a></li>
+					<li><a href="/birdlist/piedBilledGrebe">Pied-Billed Grebe</a></li>
+					<li><a href="/birdlist/pileatedWoodpecker">Pileated Woodpecker</a></li>
+					<li><a href="/birdlist/redBreastedMerganser">Red-Breasted Merganser</a></li>
+					<li><a href="/birdlist/redBreastedNuthatch">Red-Breasted Nuthatch</a></li>
+					<li><a href="/birdlist/redNeckedGrebe">Red-Necked Grebe</a></li>
+					<li><a href="/birdlist/redWingedBlackbird">Red-Winged Blackbird</a></li>
+					<li><a href="/birdlist/redhead">Redhead</a></li>
 					<li><a href="/birdlist/redpoll">Redpoll</a></li>
-					<li>Ring-Billed Gull</li>
-					<li>Ring-Necked Duck</li>
-					<li>Rock Pigeon</li>
-					<li>Rough-Legged Hawk</li>
-					<li>Ruddy Duck</li>
-					<li>Sabine's Gull</li>
-					<li>Sandhill Crane</li>
-					<li>Savannah Sparrow</li>
-					<li>Snow Goose</li>
-					<li>Solitary Sandpiper</li>
-					<li>Spotted Sandpiper</li>
-					<li>Swainson's Hawk</li>
-					<li>Trumpeter Swan</li>
-					<li>Tundra Swan</li>
-					<li>Western Grebe</li>
-					<li>Western Kingbird</li>
-					<li>Western Meadowlark</li>
-					<li>White-Breasted Nuthatch</li>
-					<li>White-Crowned Sparrow</li>
-					<li>White-Faced Ibis</li>
-					<li>White-Throated Sparrow</li>
-					<li>Whooping Crane</li>
-					<li>Willet</li>
-					<li>Wilson's Phalarope</li>
-					<li>Wood Duck</li>
-					<li>Yellow-Bellied Sapsucker</li>
-					<li>Yellow-Headed Blackbird</li>
-					<li>Yellow-Rumped Warbler</li>
+					<li><a href="/birdlist/ringBilledGull">Ring-Billed Gull</a></li>
+					<li><a href="/birdlist/ringNeckedDuck">Ring-Necked Duck</a></li>
+					<li><a href="/birdlist/rockPigeon">Rock Pigeon</a></li>
+					<li><a href="/birdlist/roughLeggedHawk">Rough-Legged Hawk</a></li>
+					<li><a href="/birdlist/ruddyDuck">Ruddy Duck</a></li>
+					<li><a href="/birdlist/sabinesGull">Sabine's Gull</a></li>
+					<li><a href="/birdlist/sandhillCrane">Sandhill Crane</a></li>
+					<li><a href="/birdlist/savannahSparrow">Savannah Sparrow</a></li>
+					<li><a href="/birdlist/snowGoose">Snow Goose</a></li>
+					<li><a href="/birdlist/solitarySandpiper">Solitary Sandpiper</a></li>
+					<li><a href="/birdlist/spottedSandpiper">Spotted Sandpiper</a></li>
+					<li><a href="/birdlist/swainsonsHawk">Swainson's Hawk</a></li>
+					<li><a href="/birdlist/trumpeterSwan">Trumpeter Swan</a></li>
+					<li><a href="/birdlist/tundraSwan">Tundra Swan</a></li>
+					<li><a href="/birdlist/westernGrebe">Western Grebe</a></li>
+					<li><a href="/birdlist/westernKingbird">Western Kingbird</a></li>
+					<li><a href="/birdlist/westernMeadowlark">Western Meadowlark</a></li>
+					<li><a href="/birdlist/whiteBreastedNuthatch">White-Breasted Nuthatch</a></li>
+					<li><a href="/birdlist/whiteCrownedSparrow">White-Crowned Sparrow</a></li>
+					<li><a href="/birdlist/whiteFacedIbis">White-Faced Ibis</a></li>
+					<li><a href="/birdlist/whiteThroatedSparrow">White-Throated Sparrow</a></li>
+					<li><a href="/birdlist/whoopingCrane">Whooping Crane</a></li>
+					<li><a href="/birdlist/willet">Willet</a></li>
+					<li><a href="/birdlist/wilsonsPhalarope">Wilson's Phalarope</a></li>
+					<li><a href="/birdlist/woodDuck">Wood Duck</a></li>
+					<li><a href="/birdlist/yellowBelliedSapsucker">Yellow-Bellied Sapsucker</a></li>
+					<li><a href="/birdlist/yellowHeadedBlackbird">Yellow-Headed Blackbird</a></li>
+					<li><a href="/birdlist/yellowRumpedWarbler">Yellow-Rumped Warbler</a></li>
 				</ol>
 			</section>
 			<section class="spec">
 				<ol>
 					<li><a href="./birdlist/americanAvocet">Avocet, American</a></li>
-					<li>Blackbird, Red-Winged</li>
-					<li>Blackbird, Yellow-Headed</li>
+					<li><a href="/birdlist/redWingedBlackbird">Blackbird, Red-Winged</a></li>
+					<li><a href="/birdlist/yellowHeadedBlackbird">Blackbird, Yellow-Headed</a></li>
 					<li><a href="/birdlist/mountainBluebird">Bluebird, Mountain</a></li>
-					<li>Bufflehead</li>
-					<li>Canvasback</li>
-					<li>Chickadee, Black-Capped</li>
-					<li>Chickadee, Boreal</li>
-					<li>Chickadee, Mountain</li>
+					<li><a href="/birdlist/bufflehead">Bufflehead</a></li>
+					<li><a href="/birdlist/canvasback">Canvasback</a></li>
+					<li><a href="/birdlist/blackCappedChickadee">Chickadee, Black-Capped</a></li>
+					<li><a href="/birdlist/borealChickadee">Chickadee, Boreal</a></li>
+					<li><a href="/birdlist/mountainChickadee">Chickadee, Mountain</a></li>
 					<li><a href="./birdlist/americanCoot">Coot, American</a></li>
-					<li>Cormorant, Double-Crested</li>
-					<li>Crane, Sandhill</li>
-					<li>Crane, Whooping</li>
-					<li>Dove, Mourning</li>
-					<li>Dowitcher, Long-Billed</li>
-					<li>Duck, Ring-necked</li>
-					<li>Duck, Ruddy</li>
-					<li>Duck, Wood</li>
-					<li>Eagle, Bald</li>
-					<li>Flicker, Northern</li>
-					<li>Gadwall</li>
-					<li>Goldeneye, Barrow's</li>
-					<li>Goldeneye, Common</li>
+					<li><a href="/birdlist/doubleCrestedCormorant">Cormorant, Double-Crested</a></li>
+					<li><a href="/birdlist/sandhillCrane">Crane, Sandhill</a></li>
+					<li><a href="/birdlist/whoopingCrane">Crane, Whooping</a></li>
+					<li><a href="/birdlist/mourningDove">Dove, Mourning</a></li>
+					<li><a href="/birdlist/longBilledDowitcher">Dowitcher, Long-Billed</a></li>
+					<li><a href="/birdlist/ringNeckedDuck">Duck, Ring-necked</a></li>
+					<li><a href="/birdlist/ruddyDuck">Duck, Ruddy</a></li>
+					<li><a href="/birdlist/woodDuck">Duck, Wood</a></li>
+					<li><a href="/birdlist/baldEagle">Eagle, Bald</a></li>
+					<li><a href="/birdlist/northernFlicker">Flicker, Northern</a></li>
+					<li><a href="/birdlist/gadwall">Gadwall</a></li>
+					<li><a href="/birdlist/barrowsGoldeneye">Goldeneye, Barrow's</a></li>
+					<li><a href="/birdlist/commonGoldeneye">Goldeneye, Common</a></li>
 					<li><a href="./birdlist/americanGoldfinch">Goldfinch, American</a></li>
-					<li>Goose, Canada</li>
-					<li>Goose, Greater White-Fronted</li>
-					<li>Goose, Snow</li>
-					<li>Grackle, Common</li>
-					<li>Grebe, Eared</li>
-					<li>Grebe, Horned</li>
-					<li>Grebe, Pied-Billed</li>
-					<li>Grebe, Red-Necked</li>
-					<li>Grebe, Western</li>
-					<li>Gull, Bonaparte's</li>
-					<li>Gull, Franklin's</li>
-					<li>Gull, Ring-Billed</li>
-					<li>Gull, Sabine's</li>
-					<li>Harrier, Northern</li>
-					<li>Hawk, Rough-Legged</li>
-					<li>Hawk, Swainson's</li>
-					<li>Heron, Great Blue</li>
-					<li>Ibis, White-Faced</li>
-					<li>Jay, Blue</li>
-					<li>Junco, Dark-Eyed</li>
-					<li>Killdeer</li>
-					<li>Kingbird, Eastern</li>
-					<li>Kingbird, Western</li>
-					<li>Lark, Horned</li>
-					<li>Loon, Common</li>
-					<li>Magpie, Black-Billed</li>
-					<li>Mallard</li>
-					<li>Meadowlark, Western</li>
-					<li>Merganser, Common</li>
-					<li>Merganser, Hooded</li>
-					<li>Merganser, Red-Breasted</li>
-					<li>Nuthatch, Red-Breasted</li>
-					<li>Nuthatch, White-Breasted</li>
-					<li>Osprey</li>
-					<li>Owl, Great Horned</li>
+					<li><a href="/birdlist/canadaGoose">Goose, Canada</a></li>
+					<li><a href="/birdlist/greaterWhiteFrontedGoose">Goose, Greater White-Fronted</a></li>
+					<li><a href="/birdlist/snowGoose">Goose, Snow</a></li>
+					<li><a href="/birdlist/commonGrackle">Grackle, Common</a></li>
+					<li><a href="/birdlist/earedGrebe">Grebe, Eared</a></li>
+					<li><a href="/birdlist/hornedGrebe">Grebe, Horned</a></li>
+					<li><a href="/birdlist/piedBilledGrebe">Grebe, Pied-Billed</a></li>
+					<li><a href="/birdlist/redNeckedGrebe">Grebe, Red-Necked</a></li>
+					<li><a href="/birdlist/westernGrebe">Grebe, Western</a></li>
+					<li><a href="/birdlist/bonapartesGull">Gull, Bonaparte's</a></li>
+					<li><a href="/birdlist/franklinsGull">Gull, Franklin's</a></li>
+					<li><a href="/birdlist/ringBilledGull">Gull, Ring-Billed</a></li>
+					<li><a href="/birdlist/sabinesGull">Gull, Sabine's</a></li>
+					<li><a href="/birdlist/northernHarrier">Harrier, Northern</a></li>
+					<li><a href="/birdlist/roughLeggedHawk">Hawk, Rough-Legged</a></li>
+					<li><a href="/birdlist/swainsonsHawk">Hawk, Swainson's</a></li>
+					<li><a href="/birdlist/greatBlueHeron">Heron, Great Blue</a></li>
+					<li><a href="/birdlist/whiteFacedIbis">Ibis, White-Faced</a></li>
+					<li><a href="/birdlist/blueJay">Jay, Blue</a></li>
+					<li><a href="/birdlist/darkEyedJunco">Junco, Dark-Eyed</a></li>
+					<li><a href="/birdlist/killdeer">Killdeer</a></li>
+					<li><a href="/birdlist/easternKingbird">Kingbird, Eastern</a></li>
+					<li><a href="/birdlist/westernKingbird">Kingbird, Western</a></li>
+					<li><a href="/birdlist/hornedLark">Lark, Horned</a></li>
+					<li><a href="/birdlist/commonLoon">Loon, Common</a></li>
+					<li><a href="/birdlist/blackBilledMagpie">Magpie, Black-Billed</a></li>
+					<li><a href="/birdlist/mallard">Mallard</a></li>
+					<li><a href="/birdlist/westernMeadowlark">Meadowlark, Western</a></li>
+					<li><a href="/birdlist/commonMerganser">Merganser, Common</a></li>
+					<li><a href="/birdlist/hoodedMerganser">Merganser, Hooded</a></li>
+					<li><a href="/birdlist/redBreastedMerganser">Merganser, Red-Breasted</a></li>
+					<li><a href="/birdlist/redBreastedNuthatch">Nuthatch, Red-Breasted</a></li>
+					<li><a href="/birdlist/whiteBreastedNuthatch">Nuthatch, White-Breasted</a></li>
+					<li><a href="/birdlist/osprey">Osprey</a></li>
+					<li><a href="/birdlist/greatHornedOwl">Owl, Great Horned</a></li>
 					<li><a href="./birdlist/americanWhitePelican">Pelican, American White</a></li>
-					<li>Phalarope, Wilson's</li>
-					<li>Pigeon, Rock</li>
-					<li>Pintail, Northern</li>
+					<li><a href="/birdlist/wilsonsPhalarope">Phalarope, Wilson's</a></li>
+					<li><a href="/birdlist/rockPigeon">Pigeon, Rock</a></li>
+					<li><a href="/birdlist/northernPintail">Pintail, Northern</a></li>
 					<li><a href="./birdlist/americanPipit">Pipit, American</a></li>
-					<li>Plover, Black-Bellied</li>
-					<li>Raven, Common</li>
-					<li>Redhead</li>
+					<li><a href="/birdlist/blackBelliedPlover">Plover, Black-Bellied</a></li>
+					<li><a href="/birdlist/commonRaven">Raven, Common</a></li>
+					<li><a href="/birdlist/redhead">Redhead</a></li>
 					<li><a href="/birdlist/redpoll">Redpoll</a></li>
 					<li><a href="./birdlist/americanRobin">Robin, American</a></li>
-					<li>Sandpiper, Baird's</li>
-					<li>Sandpiper, Least</li>
-					<li>Sandpiper, Solitary</li>
-					<li>Sandpiper, Spotted</li>
-					<li>Sapsucker, Yellow-Bellied</li>
-					<li>Scaup, Lesser</li>
-					<li>Shoveler, Northern</li>
-					<li>Shrike, Northern</li>
-					<li>Sparrow, Savannah</li>
-					<li>Sparrow, White-Crowned</li>
-					<li>Sparrow, White-Throated</li>
-					<li>Starling, European</li>
+					<li><a href="/birdlist/bairdsSandpiper">Sandpiper, Baird's</a></li>
+					<li><a href="/birdlist/leastSandpiper">Sandpiper, Least</a></li>
+					<li><a href="/birdlist/solitarySandpiper">Sandpiper, Solitary</a></li>
+					<li><a href="/birdlist/spottedSandpiper">Sandpiper, Spotted</a></li>
+					<li><a href="/birdlist/yellowBelliedSapsucker">Sapsucker, Yellow-Bellied</a></li>
+					<li><a href="/birdlist/lesserScaup">Scaup, Lesser</a></li>
+					<li><a href="/birdlist/northernShoveler">Shoveler, Northern</a></li>
+					<li><a href="/birdlist/northernShrike">Shrike, Northern</a></li>
+					<li><a href="/birdlist/savannahSparrow">Sparrow, Savannah</a></li>
+					<li><a href="/birdlist/whiteCrownedSparrow">Sparrow, White-Crowned</a></li>
+					<li><a href="/birdlist/whiteThroatedSparrow">Sparrow, White-Throated</a></li>
+					<li><a href="/birdlist/europeanStarling">Starling, European</a></li>
 					<li><a href="/birdlist/blackNeckedStilt">Stilt, Black-Necked</a></li>
-					<li>Swan, Trumpeter</li>
-					<li>Swan, Tundra</li>
-					<li>Teal, Blue-Winged</li>
-					<li>Teal, Cinnamon</li>
-					<li>Teal, Green-Winged</li>
-					<li>Tern, Caspian</li>
-					<li>Warbler, Yellow-Rumped</li>
-					<li>Waxwing, Cedar</li>
-					<li>Wigeon, American</li>
-					<li>Willet</li>
-					<li>Woodpecker, Downy</li>
-					<li>Woodpecker, Pileated</li>
-					<li>Yellowlegs, Greater</li>
-					<li>Yellowlegs, Lesser</li>
+					<li><a href="/birdlist/trumpeterSwan">Swan, Trumpeter</a></li>
+					<li><a href="/birdlist/tundraSwan">Swan, Tundra</a></li>
+					<li><a href="/birdlist/blueWingedTeal">Teal, Blue-Winged</a></li>
+					<li><a href="/birdlist/cinnamonTeal">Teal, Cinnamon</a></li>
+					<li><a href="/birdlist/greenWingedTeal">Teal, Green-Winged</a></li>
+					<li><a href="/birdlist/caspianTern">Tern, Caspian</a></li>
+					<li><a href="/birdlist/yellowRumpedWarbler">Warbler, Yellow-Rumped</a></li>
+					<li><a href="/birdlist/cedarWaxwing">Waxwing, Cedar</a></li>
+					<li><a href="/birdlist/americanWigeon">Wigeon, American</a></li>
+					<li><a href="/birdlist/willet">Willet</a></li>
+					<li><a href="/birdlist/downyWoodpecker">Woodpecker, Downy</a></li>
+					<li><a href="/birdlist/pileatedWoodpecker">Woodpecker, Pileated</a></li>
+					<li><a href="/birdlist/greaterYellowlegs">Yellowlegs, Greater</a></li>
+					<li><a href="/birdlist/lesserYellowlegs">Yellowlegs, Lesser</a></li>
 				</ol>
 			</section>
 		</div>
