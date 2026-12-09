@@ -6,30 +6,13 @@ body {
 	font-size: clamp(12px, 1.325vw, 30px);
 }
 
-html {
-	// if overflow is used above, then it reserves space for two scrollbars
-	overflow-y: auto;
-	scrollbar-gutter: stable;
-}
-
 *,
 *:before,
 *:after {
 	box-sizing: inherit;
 }
 
-.top-matter {
-	display: flex;
-	font-family: cordelius;
-	font-size: 275%;
-	font-weight: bold;
-	justify-content: space-between;
-	min-height: 2rem;
-	padding: 0.25em;
-	text-align: left;
-}
-
-// image links to bird pages (Blackbirds, Chickadees, ...)
+// image links to bird pages (Blackbirds, Chickadees, ...) from main birds album
 .bird-type-page-links {
 	display: flex;
 	flex-wrap: wrap;
@@ -62,8 +45,19 @@ html {
 	font-family: text;
 	height: 100dvh;
 	overflow: hidden;
+	// background: blue;
 }
 
+// .top-matter {
+// 	display: flex;
+// 	font-family: cordelius;
+// 	font-size: 275%;
+// 	font-weight: bold;
+// 	justify-content: space-between;
+// 	min-height: 2rem;
+// 	padding: 0.5em;
+// 	text-align: left;
+// }
 .top-matter {
 	display: flex;
 	flex-shrink: 0;
@@ -72,33 +66,65 @@ html {
 	justify-content: space-between;
 	margin-bottom: 0.5em;
 	text-align: left;
-	.title,
-	.bird-list {
-		font-size: clamp(16px, 1.75vw, 30px);
+	.title {
+		font-family: jost;
+		// font-family: Arial;
+		font-size: clamp(16px, 1.875vw, 30px);
 		margin-top: 0;
-		padding-top: 0.5em;
+		padding-top: 0.25em;
 		text-decoration: underline;
 	}
 }
 
 .bird-list {
 	main {
-		// background: yellow;
+		overflow-y: auto;
+	}
+	.lists {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 5em;
+	}
+}
+
+.bird-list-species-page {
+	main {
 		align-items: center;
 		display: flex;
-		justify-content: space-around;
+		justify-content: center;
 		flex-wrap: wrap;
-		gap: 3em;
+		gap: 5em;
 		padding-inline: 5em;
 		overflow: auto;
 		scrollbar-gutter: stable;
+		text-align: center;
+		.thumbnail {
+			min-width: 300px;
+			text-align: center;
+			width: 25%;
+		}
+		.thumbnail-button {
+			width: 100%;
+			padding: 0;
+			border: 0;
+			background: transparent;
+			cursor: zoom-in;
+		}
 
-		.location {
-			font-size: 125%;
-			padding-top: 0.5em;
+		.caption {
+			font-family: jost;
+			font-size: 112.5%;
 		}
 		.filename {
-			font-family: Arial;
+			font-family: jost;
 		}
 	}
+}
+
+enhanced\:img {
+	border: 10px solid black;
+	box-shadow: 0 0 0.5em 0.15em grey;
+	height: auto;
+	width: 100%;
 }

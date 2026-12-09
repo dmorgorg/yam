@@ -18,7 +18,7 @@
 	];
 </script>
 
-<div class="container bird-list">
+<div class="container bird-list-species-page">
 	<div class="top-matter">
 		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked="true" />
 		<div class="title">{title}</div>
@@ -48,29 +48,10 @@
 <ImageModal bind:this={imageModal} {imagesArray} {title} />
 
 <style>
-	/* .container {
-		font-family: text;
-	} */
-
-	.thumbnail {
-		min-width: 400px;
-		text-align: center;
-		width: 20%;
-
-		enhanced\:img {
-			border: 1px solid black;
-			box-shadow: 0 0 0.5em 0.15em grey;
-			height: auto;
-
-			width: 100%;
-		}
-	}
-
-	.thumbnail-button {
+	enhanced\:img {
+		border: 1px solid black;
+		box-shadow: 0 0 0.5em 0.15em grey;
+		height: auto;
 		width: 100%;
-		padding: 0;
-		border: 0;
-		background: transparent;
-		cursor: zoom-in;
 	}
 </style>

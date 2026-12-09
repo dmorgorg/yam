@@ -4,6 +4,7 @@
 	import favicon from '$lib/assets/camera.png';
 	import homeBird from '$lib/images/birds/2026/07/2026-07-31-182041-PR.jpg?enhanced';
 	import homeJeannette from '$lib/images/jeannette/1960.jpg?enhanced';
+	import homeBirdList from '$lib/images/birds/birdlistpart.png?enhanced';
 	import '$lib/styling/app.css';
 </script>
 
@@ -13,14 +14,11 @@
 
 <!-- <div class="outer"> -->
 <div class="container">
-	<!-- <header>
-		<HomeIcon fontSize="3vw" />
-	</header> -->
-	<div class="top-matter">
+	<header class="top-matter">
 		<HomeIcon fontSize="3vw" />
 		<!-- <div class="bird-type">Birds...</div> -->
 		<!-- <Spacer fontSize="clamp(10px, 1.75vw, 20px)" /> -->
-	</div>
+	</header>
 	<div class="wrapper">
 		<div class="home-page-links-container">
 			<a href="/birds">
@@ -32,14 +30,14 @@
 
 			<a href="/jeannette">
 				<div class="photo-link">
-					<enhanced:img src={homeJeannette} alt="where are you" />
+					<enhanced:img src={homeJeannette} alt="jeannette in berne" />
 					Jeannette Elisabeth Morgan (n&eacute;e&nbsp;Blanc) 14th&nbsp;July,&nbsp;1932 &ndash; 13th&nbsp;November,&nbsp;2024
 				</div>
 			</a>
 
 			<a href="/birdlist">
 				<div class="photo-link">
-					<enhanced:img src={homeJeannette} alt="where are you" />
+					<enhanced:img src={homeBirdList} alt="partial bird list" />
 					My Bird List
 				</div>
 			</a>
@@ -74,6 +72,7 @@
 	}
 
 	.home-page-links-container {
+		align-items: center;
 		display: flex;
 		justify-content: space-evenly;
 		width: 90%;

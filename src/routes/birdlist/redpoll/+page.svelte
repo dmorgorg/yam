@@ -4,7 +4,7 @@
 	import Spacer from '$lib/components/Spacer.svelte';
 	import '$lib/styling/app.css';
 
-	let title = 'American Goldfinch';
+	let title = '(Common) Redpoll';
 	let imageModal = $state();
 
 	import f01 from '$lib/images/birds/2025/2025-02-09-115712-PR.jpg?enhanced';
@@ -36,7 +36,7 @@
 	];
 </script>
 
-<div class="container bird-list">
+<div class="container bird-list-species-page">
 	<div class="top-matter">
 		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked="true" />
 		<div class="title">{title}</div>

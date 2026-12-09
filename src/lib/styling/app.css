@@ -6,26 +6,10 @@ body {
   font-size: clamp(12px, 1.325vw, 30px);
 }
 
-html {
-  overflow-y: auto;
-  scrollbar-gutter: stable;
-}
-
 *,
 *:before,
 *:after {
   box-sizing: inherit;
-}
-
-.top-matter {
-  display: flex;
-  font-family: cordelius;
-  font-size: 275%;
-  font-weight: bold;
-  justify-content: space-between;
-  min-height: 2rem;
-  padding: 0.25em;
-  text-align: left;
 }
 
 .bird-type-page-links {
@@ -69,28 +53,58 @@ html {
   margin-bottom: 0.5em;
   text-align: left;
 }
-.top-matter .title,
-.top-matter .bird-list {
-  font-size: clamp(16px, 1.75vw, 30px);
+.top-matter .title {
+  font-family: jost;
+  font-size: clamp(16px, 1.875vw, 30px);
   margin-top: 0;
-  padding-top: 0.5em;
+  padding-top: 0.25em;
   text-decoration: underline;
 }
 
 .bird-list main {
+  overflow-y: auto;
+}
+.bird-list .lists {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5em;
+}
+
+.bird-list-species-page main {
   align-items: center;
   display: flex;
-  justify-content: space-around;
+  justify-content: center;
   flex-wrap: wrap;
-  gap: 3em;
+  gap: 5em;
   padding-inline: 5em;
   overflow: auto;
   scrollbar-gutter: stable;
+  text-align: center;
 }
-.bird-list main .location {
-  font-size: 125%;
-  padding-top: 0.5em;
+.bird-list-species-page main .thumbnail {
+  min-width: 300px;
+  text-align: center;
+  width: 25%;
 }
-.bird-list main .filename {
-  font-family: Arial;
+.bird-list-species-page main .thumbnail-button {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+.bird-list-species-page main .caption {
+  font-family: jost;
+  font-size: 112.5%;
+}
+.bird-list-species-page main .filename {
+  font-family: jost;
+}
+
+enhanced\:img {
+  border: 10px solid black;
+  box-shadow: 0 0 0.5em 0.15em grey;
+  height: auto;
+  width: 100%;
 }/*# sourceMappingURL=app.css.map */

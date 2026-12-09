@@ -57,7 +57,7 @@
 			style:--max-image-width="{(80 * imagesArray[selectedIndex].image.img.w) /
 				imagesArray[selectedIndex].image.img.h}dvh"
 			onoutroend={() => dialog.close()}
-			transition:scale={{ start: 0.8, duration: 200 }}
+			transition:scale={{ start: 0.8, duration: 600 }}
 		>
 			<button class="close" aria-label="Close photograph" onclick={() => (previewVisible = false)}
 				>×</button
@@ -79,8 +79,8 @@
 							class="preview"
 							aria-label="Close photograph"
 							onclick={() => (previewVisible = false)}
-							in:fly={{ x: `${slideDirection * 100}%`, opacity: 1, duration: 300 }}
-							out:fly={{ x: `${-slideDirection * 100}%`, opacity: 1, duration: 300 }}
+							in:fly={{ x: `${slideDirection * 100}%`, opacity: 1, duration: 1000 }}
+							out:fly={{ x: `${-slideDirection * 100}%`, opacity: 1, duration: 1000 }}
 						>
 							<enhanced:img src={img.image} sizes="90vw" alt={title} />
 						</button>

@@ -12,3 +12,8 @@
 	font-family: 'candara';
 	src: url($lib/fonts/Candara.ttf) format('truetype');
 }
+
+@font-face {
+	font-family: 'jost';
+	src: url($lib/fonts/Jost-400-Book.otf) format('truetype');
+}

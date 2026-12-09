@@ -3,13 +3,13 @@
 	import Spacer from '$lib/components/Spacer.svelte';
 	import '$lib/styling/app.css';
 
-	let title = 'My Bird List';
+	let title = 'My Bird (Photo) List';
 </script>
 
 <div class="container bird-list">
 	<div class="top-matter">
 		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked="true" />
-		<div class="bird-type">{title}</div>
+		<div class="title">{title}</div>
 		<Spacer fontSize="clamp(10px, 1.75vw, 20px)" />
 	</div>
 	<main>
@@ -217,39 +217,3 @@
 		</div>
 	</main>
 </div>
-
-<style>
-	/* .container {
-		display: flex;
-		flex-direction: column;
-		font-family: Verdana, Geneva, Tahoma, sans-serif;
-		font-family: text;
-		height: 100dvh;
-		overflow: hidden;
-	} */
-	.top-matter {
-		display: flex;
-		flex-shrink: 0;
-		font-family: cordelius;
-		font-size: 125%;
-		font-weight: bold;
-		height: 3em;
-		justify-content: space-between;
-		min-height: 2rem;
-		padding: 0.25em;
-		text-align: left;
-		/* .bird-type {
-			padding-top: 1em;
-		} */
-	}
-	main {
-		flex: 1;
-		min-height: 0;
-		overflow-y: auto;
-	}
-	.lists {
-		display: flex;
-		flex-wrap: wrap;
-		justify-content: space-evenly;
-	}
-</style>
