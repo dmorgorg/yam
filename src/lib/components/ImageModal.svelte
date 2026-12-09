@@ -9,6 +9,7 @@
 	let dialog;
 	let previousButton = $state();
 	let nextButton = $state();
+	const slideDistance = 110;
 
 	export function open(index) {
 		if (!Number.isInteger(index) || index < 0 || index >= imagesArray.length) {
@@ -88,8 +89,8 @@
 							class="preview"
 							aria-label="Close photograph"
 							onclick={() => (previewVisible = false)}
-							in:fly={{ x: `${slideDirection * 100}%`, opacity: 1, duration: 1000 }}
-							out:fly={{ x: `${-slideDirection * 100}%`, opacity: 1, duration: 1000 }}
+							in:fly={{ x: `${slideDirection * slideDistance}%`, opacity: 1, duration: 1000 }}
+							out:fly={{ x: `${-slideDirection * slideDistance}%`, opacity: 1, duration: 1000 }}
 						>
 							<enhanced:img src={img.image} sizes="90vw" alt={title} />
 						</button>
@@ -106,6 +107,9 @@
 			{/if}
 			<div class="image-count" aria-live="polite" aria-atomic="true">
 				{title} ({selectedIndex + 1}/{imagesArray.length})
+				{#if imagesArray[selectedIndex].filename}
+					<div class="filename">{imagesArray[selectedIndex].filename}</div>
+				{/if}
 			</div>
 		</div>
 	{/if}
@@ -183,6 +187,12 @@
 		font-family: jost;
 		/* font-weight: bold; */
 		line-height: 1;
+	}
+
+	.filename {
+		margin-top: 0.4em;
+		line-height: 1.2;
+		overflow-wrap: anywhere;
 	}
 
 	.preview {

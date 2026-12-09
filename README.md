@@ -32,7 +32,8 @@ npm run dev -- --open
 ## Image modal
 
 Use `ImageModal` with an array of objects whose `image` properties are imported
-with `?enhanced`. Bind the component and call `open(index)` from a thumbnail:
+with `?enhanced`. An optional `filename` is shown beneath the image counter.
+Bind the component and call `open(index)` from a thumbnail:
 
 ```svelte
 <script>
@@ -41,7 +42,7 @@ with `?enhanced`. Bind the component and call `open(index)` from a thumbnail:
 
 	let imageModal = $state();
 	let title = 'American Avocet';
-	let imagesArray = [{ image: photo }];
+	let imagesArray = [{ image: photo, filename: '2026-08-06-165118-PR.jpg' }];
 </script>
 
 {#each imagesArray as item, index}
