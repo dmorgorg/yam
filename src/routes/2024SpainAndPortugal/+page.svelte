@@ -13,6 +13,23 @@
 	import sp04 from '$lib/images/2024SpainAndPortugal/2024-05-04-152522.jpg?enhanced';
 	import sp05 from '$lib/images/2024SpainAndPortugal/2024-05-05-160954.jpg?enhanced';
 	import sp06 from '$lib/images/2024SpainAndPortugal/2024-05-05-161813.jpg?enhanced';
+	import sp07 from '$lib/images/2024SpainAndPortugal/2024-05-05-163011.jpg?enhanced';
+	import sp08 from '$lib/images/2024SpainAndPortugal/2024-05-05-165540.jpg?enhanced';
+	import sp09 from '$lib/images/2024SpainAndPortugal/2024-05-05-165729.jpg?enhanced';
+	import sp10 from '$lib/images/2024SpainAndPortugal/2024-05-05-170326.jpg?enhanced';
+	import sp11 from '$lib/images/2024SpainAndPortugal/2024-05-07-125106.jpg?enhanced';
+	import sp12 from '$lib/images/2024SpainAndPortugal/2024-05-08-120238.jpg?enhanced';
+	import sp13 from '$lib/images/2024SpainAndPortugal/2024-05-08-130522.jpg?enhanced';
+	import sp14 from '$lib/images/2024SpainAndPortugal/2024-05-08-130538.jpg?enhanced';
+	import sp15 from '$lib/images/2024SpainAndPortugal/2024-05-08-144643.jpg?enhanced';
+	import sp16 from '$lib/images/2024SpainAndPortugal/2024-05-11-125619.jpg?enhanced';
+	import sp17 from '$lib/images/2024SpainAndPortugal/2024-05-11-151131.jpg?enhanced';
+	import sp18 from '$lib/images/2024SpainAndPortugal/2024-05-11-163745.jpg?enhanced';
+	import sp19 from '$lib/images/2024SpainAndPortugal/2024-05-11-185737.jpg?enhanced';
+	import sp20 from '$lib/images/2024SpainAndPortugal/2024-05-12-085213.jpg?enhanced';
+	import sp21 from '$lib/images/2024SpainAndPortugal/2024-05-12-085238.jpg?enhanced';
+	import sp22 from '$lib/images/2024SpainAndPortugal/2024-05-12-085238.jpg?enhanced';
+	import sp23 from '$lib/images/2024SpainAndPortugal/2024-05-12-133951.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -47,9 +64,90 @@
 			filename: '2024-05-05-161813.jpg'
 		},
 		{
-			image: sp06,
+			image: sp07,
+			caption: 'Umbrellas appear to be standard equipment!',
+			filename: '2024-05-05-163011.jpg'
+		},
+		{
+			image: sp08,
+			caption: 'Oviedo',
+			filename: '2024-05-05-165540.jpg'
+		},
+		{
+			image: sp09,
 			caption: 'The Camino Primitivo starts in Oviedo',
 			filename: '2024-05-05-165729.jpg'
+		},
+		{
+			image: sp10,
+			caption: 'Oviedo',
+			filename: '2024-05-05-170326.jpg'
+		},
+		{
+			image: sp11,
+			caption: 'Oviedo',
+			filename: '2024-05-07-125106.jpg'
+		},
+		{
+			image: sp12,
+			caption: 'It gets hilly immediately south of Oviedo',
+			filename: '2024-05-08-120238.jpg'
+		},
+		{
+			image: sp13,
+			caption: 'Beautiful countryside.',
+			filename: '2024-05-08-130522.jpg'
+		},
+		{
+			image: sp14,
+			caption: 'Quiet lanes and not too hot. Quite magical.',
+			filename: '2024-05-08-44643.jpg'
+		},
+		{
+			image: sp15,
+			caption: 'These are the Cantabrian mountains.',
+			filename: '2024-05-08-144643.jpg'
+		},
+		{
+			image: sp16,
+			caption: 'Climbing south from Pola de Lena; a hard day with accompanying rain.',
+			filename: '2024-05-11-125619.jpg'
+		},
+
+		{
+			image: sp17,
+			caption: 'But rewarding views approaching the pass.',
+			filename: '2024-05-11-151131.jpg'
+		},
+		{
+			image: sp18,
+			caption: "There's even a skihill up here.",
+			filename: '2024-05-11-163745.jpg'
+		},
+		{
+			image: sp19,
+			caption: 'Climbing south from Pola de Lena; a hard day with accompanying rain.',
+			filename: '2024-05-11-185737.jpg'
+		},
+		{
+			image: sp20,
+			caption: 'Climbing south from Pola de Lena; a hard day with accompanying rain.',
+			filename: '2024-05-12-085213.jpg'
+		},
+		{
+			image: sp21,
+			caption: 'Climbing south from Pola de Lena; a hard day with accompanying rain.',
+			filename: '2024-05-12-085238.jpg'
+		},
+		{
+			image: sp22,
+			caption: 'Climbing south from Pola de Lena; a hard day with accompanying rain.',
+			filename: '2024-05-12-085238.jpg'
+		},
+		{
+			image: sp23,
+			caption: 'Climbing south from Pola de Lena; a hard day with accompanying rain.',
+			filename: '2024-05-12-133951.jpg'
 		}
 	];
 </script>
