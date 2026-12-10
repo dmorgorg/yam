@@ -198,7 +198,6 @@
 			background-color 1s,
 			border-color 1s;
 		width: 16em;
-		// max-height: calc(100vh - 2.75em);
 	}
 
 	.dropDown.open {
@@ -214,8 +213,6 @@
 	}
 
 	.list {
-		// background: white;
-		// background: yellow;
 		border-bottom-left-radius: 0.75vw;
 		list-style-type: none;
 		margin: 0;
@@ -223,7 +220,7 @@
 		max-height: calc(100vh - 2.75em);
 		max-height: calc(100dvh - 2.75em);
 		overflow-y: auto;
-		// overscroll-behavior-y: contain;
+		/* overscroll-behavior-y: contain; */
 		padding-block: 0.5em;
 		padding-inline: 1em;
 		scrollbar-color: #888 transparent;
