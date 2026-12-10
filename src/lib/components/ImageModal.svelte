@@ -106,9 +106,10 @@
 				{/each}
 			</div>
 			<div class="image-count" aria-live="polite" aria-atomic="true">
-				{title} ({selectedIndex + 1}/{imagesArray.length})
+				<p class="caption">{imagesArray[selectedIndex].caption}</p>
+				<span class="title">({selectedIndex + 1}/{imagesArray.length}) {title}</span>
 				{#if imagesArray[selectedIndex].filename}
-					<div class="filename">{imagesArray[selectedIndex].filename}</div>
+					<span class="filename">({imagesArray[selectedIndex].filename})</span>
 				{/if}
 			</div>
 		</div>

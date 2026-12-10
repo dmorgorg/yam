@@ -10,6 +10,7 @@
 	import w01 from '$lib/images/2024SpainAndPortugal/2024-05-02-125625.jpg?enhanced';
 	import w02 from '$lib/images/2024SpainAndPortugal/2024-05-02-125643.jpg?enhanced';
 	import w03 from '$lib/images/2024SpainAndPortugal/2024-05-05-161813.jpg?enhanced';
+	import w04 from '$lib/images/2024SpainAndPortugal/2024-05-05-165729.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -26,6 +27,11 @@
 			image: w03,
 			caption: 'Oviedo, Asturias',
 			filename: '2024-05-05-161813.jpg'
+		},
+		{
+			image: w04,
+			caption: 'The Camino Primitivo starts in Oviedo',
+			filename: '2024-05-05-165729.jpg'
 		}
 	];
 </script>

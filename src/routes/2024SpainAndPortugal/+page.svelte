@@ -4,39 +4,57 @@
 	import Spacer from '$lib/components/Spacer.svelte';
 	import '$lib/styling/app.css';
 
-	let title = 'Ruta de la Plata Ride';
+	let title = 'The Ruta de la Plata, southwards';
 	let imageModal = $state();
 
-	import s03 from '$lib/images/birds/2026/08/2026-08-06-165118-PR.jpg?enhanced';
-	import s04 from '$lib/images/birds/2026/08/2026-08-06-165313-PR.jpg?enhanced';
-	import s05 from '$lib/images/birds/2026/08/2026-08-06-165333-PR.jpg?enhanced';
-	import s06 from '$lib/images/birds/2026/08/2026-08-14-180337-PR.jpg?enhanced';
+	import sp01 from '$lib/images/2024SpainAndPortugal/2024-05-02-125625.jpg?enhanced';
+	import sp02 from '$lib/images/2024SpainAndPortugal/2024-05-02-125643.jpg?enhanced';
+	import sp03 from '$lib/images/2024SpainAndPortugal/2024-05-03-152325.jpg?enhanced';
+	import sp04 from '$lib/images/2024SpainAndPortugal/2024-05-04-152522.jpg?enhanced';
+	import sp05 from '$lib/images/2024SpainAndPortugal/2024-05-05-160954.jpg?enhanced';
+	import sp06 from '$lib/images/2024SpainAndPortugal/2024-05-05-161813.jpg?enhanced';
 
 	export const imagesArray = [
 		{
-			image: s03,
-			caption: 'Weed Lake, Alberta.',
-			filename: '2026-08-06-165118-PR.jpg'
+			image: sp01,
+			caption: 'Somewhere in South-East London (on my way to the train to Portsmouth)',
+			filename: '2024-05-02-125625.jpg'
 		},
 		{
-			image: s05,
-			caption: 'Weed Lake, Alberta.',
-			filename: '2026-08-06-165313-PR.jpg'
+			image: sp02,
+			caption: 'South-East London',
+			filename: '2024-05-02-125643.jpg'
 		},
 		{
-			image: s04,
-			caption: 'Weed Lake, Alberta.',
-			filename: '2026-08-06-165333-PR.jpg'
+			image: sp03,
+			caption: 'On the ferry from Portsmouth to Santander',
+			filename: '2024-05-03-152325.jpg'
 		},
 		{
-			image: s06,
-			caption: 'Weed Lake, Alberta. ',
-			filename: '2026-08-14-180337-PR.jpg'
+			image: sp04,
+			caption:
+				'The narrow-gauge Fev&eacute; railway along the north coast is very bicycle-friendly. Santander to Oviedo.',
+			filename: '2024-05-04-152522.jpg'
+		},
+		{
+			image: sp05,
+			caption: 'Oviedo',
+			filename: '2024-05-05-165729.jpg'
+		},
+		{
+			image: sp06,
+			caption: 'Oviedo',
+			filename: '2024-05-05-161813.jpg'
+		},
+		{
+			image: sp06,
+			caption: 'The Camino Primitivo starts in Oviedo',
+			filename: '2024-05-05-165729.jpg'
 		}
 	];
 </script>
 
-<div class="container bird-list-species-page">
+<div class="container wall-art-page">
 	<div class="top-matter">
 		<HomeIcon fontSize="clamp(10px, 1.75vw, 20px)" linked="true" />
 		<div class="title">{title}</div>
@@ -57,7 +75,7 @@
 					/>
 				</button>
 				<div class="caption">{@html img.caption}</div>
-				<div class="filename">{@html img.filename}</div>
+				<div class="filename">({@html img.filename})</div>
 			</div>
 		{/each}
 	</main>
@@ -66,29 +84,10 @@
 <ImageModal bind:this={imageModal} {imagesArray} {title} />
 
 <style>
-	/* .container {
-		font-family: text;
-	} */
-
-	.thumbnail {
-		min-width: 400px;
-		text-align: center;
-		width: 20%;
-
-		enhanced\:img {
-			border: 1px solid black;
-			box-shadow: 0 0 0.5em 0.15em grey;
-			height: auto;
-
-			width: 100%;
-		}
-	}
-
-	.thumbnail-button {
+	enhanced\:img {
+		border: 1px solid black;
+		box-shadow: 0 0 0.5em 0.15em grey;
+		height: auto;
 		width: 100%;
-		padding: 0;
-		border: 0;
-		background: transparent;
-		cursor: zoom-in;
 	}
 </style>
