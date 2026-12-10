@@ -72,7 +72,8 @@ body {
   gap: 5em;
 }
 
-.bird-list-species-page main {
+.bird-list-species-page main,
+.wall-art-page main {
   align-items: center;
   display: flex;
   justify-content: center;
@@ -84,23 +85,27 @@ body {
   scrollbar-gutter: stable;
   text-align: center;
 }
-.bird-list-species-page main .thumbnail {
+.bird-list-species-page main .thumbnail,
+.wall-art-page main .thumbnail {
   min-width: 300px;
   text-align: center;
   width: 25%;
 }
-.bird-list-species-page main .thumbnail-button {
+.bird-list-species-page main .thumbnail-button,
+.wall-art-page main .thumbnail-button {
   width: 100%;
   padding: 0;
   border: 0;
   background: transparent;
   cursor: zoom-in;
 }
-.bird-list-species-page main .caption {
+.bird-list-species-page main .caption,
+.wall-art-page main .caption {
   font-family: jost;
   font-size: 112.5%;
 }
-.bird-list-species-page main .filename {
+.bird-list-species-page main .filename,
+.wall-art-page main .filename {
   font-family: jost;
 }
 
