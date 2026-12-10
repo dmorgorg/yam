@@ -1,5 +1,5 @@
 <script>
-	import { fly, scale } from 'svelte/transition';
+	import { fade, fly, scale } from 'svelte/transition';
 	import '$lib/styling/fonts.css';
 
 	let { imagesArray, title } = $props();
@@ -60,13 +60,7 @@
 	aria-label="Enlarged photograph of {title}"
 >
 	{#if previewVisible}
-		<div
-			class="preview-container"
-			style:--max-image-width="{(80 * imagesArray[selectedIndex].image.img.w) /
-				imagesArray[selectedIndex].image.img.h}dvh"
-			onoutroend={() => dialog.close()}
-			transition:scale={{ start: 0.8, duration: 600 }}
-		>
+		<div class="controls" transition:fade={{ duration: 600 }}>
 			<button class="close" aria-label="Close photograph" onclick={() => (previewVisible = false)}
 				>×</button
 			>
@@ -77,7 +71,21 @@
 					aria-label="Previous photograph"
 					onclick={() => changeImage(-1)}>‹</button
 				>
+				<button
+					class="arrow next"
+					bind:this={nextButton}
+					aria-label="Next photograph"
+					onclick={() => changeImage(1)}>›</button
+				>
 			{/if}
+		</div>
+		<div
+			class="preview-container"
+			style:--max-image-width="{(80 * imagesArray[selectedIndex].image.img.w) /
+				imagesArray[selectedIndex].image.img.h}dvh"
+			onoutroend={() => dialog.close()}
+			transition:scale={{ start: 0.8, duration: 600 }}
+		>
 			<div
 				class="preview-stack"
 				style:aspect-ratio="{imagesArray[selectedIndex].image.img.w} / {imagesArray[selectedIndex]
@@ -97,14 +105,6 @@
 					{/if}
 				{/each}
 			</div>
-			{#if imagesArray.length > 1}
-				<button
-					class="arrow next"
-					bind:this={nextButton}
-					aria-label="Next photograph"
-					onclick={() => changeImage(1)}>›</button
-				>
-			{/if}
 			<div class="image-count" aria-live="polite" aria-atomic="true">
 				{title} ({selectedIndex + 1}/{imagesArray.length})
 				{#if imagesArray[selectedIndex].filename}
@@ -131,10 +131,16 @@
 		background: black;
 	}
 
+	.controls {
+		position: fixed;
+		inset: 0;
+		z-index: 1;
+		pointer-events: none;
+	}
+
 	.close,
 	.arrow {
 		position: absolute;
-		z-index: 1;
 		padding: 0.25em 0.5em;
 		border: 0;
 		background: #fff;
@@ -142,12 +148,12 @@
 		font-size: 1.5rem;
 		line-height: 1;
 		cursor: pointer;
+		pointer-events: auto;
 	}
 
 	.close {
-		top: 0;
-		right: 0;
-		transform: translate(50%, -50%);
+		top: 0.5em;
+		right: 0.5em;
 	}
 
 	.arrow {
@@ -155,13 +161,13 @@
 	}
 
 	.previous {
-		left: 0;
-		transform: translate(-50%, -50%);
+		left: 0.5em;
+		transform: translateY(-50%);
 	}
 
 	.next {
-		right: 0;
-		transform: translate(50%, -50%);
+		right: 0.5em;
+		transform: translateY(-50%);
 	}
 
 	.preview-container {
@@ -178,10 +184,6 @@
 	}
 
 	.image-count {
-		position: absolute;
-		top: 100%;
-		left: 50%;
-		transform: translateX(-50%);
 		margin-top: 0.5em;
 		color: white;
 		font-family: jost;
