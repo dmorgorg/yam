@@ -4,7 +4,7 @@
 	import favicon from '$lib/assets/camera.png';
 	import homeBird from '$lib/images/birds/2026/07/2026-07-31-182041-PR.jpg?enhanced';
 	import homeJeannette from '$lib/images/jeannette/1960.jpg?enhanced';
-	import homeBirdList from '$lib/images/birds/birdlistpart.png?enhanced';
+	import homeBirdList from '$lib/images/birds/2026/09/2026-09-12-183312-1-PR.jpg?enhanced';
 	import '$lib/styling/app.css';
 </script>
 
@@ -37,10 +37,23 @@
 
 			<a href="/birdlist">
 				<div class="photo-link">
-					<div class="w-50">
-						<enhanced:img src={homeBirdList} alt="partial bird list" />
-						My Bird List
-					</div>
+					<!-- <div class="w-50"> -->
+					<enhanced:img src={homeBirdList} alt="partial bird list" />
+					My Bird List
+					<!-- </div> -->
+				</div>
+			</a>
+
+			<a href="/wallArt">
+				<div class="photo-link">
+					<enhanced:img src={homeBirdList} alt="partial bird list" />
+					Wall Art
+				</div>
+			</a>
+			<a href="/2024SpainAndPortugal">
+				<div class="photo-link">
+					<enhanced:img src={homeBirdList} alt="partial bird list" />
+					2024 Spain and Portugal
 				</div>
 			</a>
 		</div>
@@ -64,21 +77,24 @@
 		display: flex;
 		flex-direction: column;
 		height: 100vh;
+		overflow-y: scroll;
 	}
 
 	.wrapper {
 		flex: 1;
 		display: flex;
 		flex-direction: column;
-		justify-content: center;
 	}
 
 	.home-page-links-container {
 		align-items: center;
 		display: flex;
+		flex-wrap: wrap;
+		gap: 2em;
 		justify-content: space-evenly;
 		width: 90%;
 		margin-inline: auto;
+		margin-bottom: 2em;
 
 		a:link,
 		a:visited,

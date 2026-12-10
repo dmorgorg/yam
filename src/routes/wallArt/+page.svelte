@@ -7,9 +7,9 @@
 	let title = 'Wall Art';
 	let imageModal = $state();
 
-	import w01 from '$lib/images/2024-05-02-125625.jpg?enhanced';
-	import w02 from '$lib/images/2024-05-02-125643.jpg?enhanced';
-	import w03 from '$lib/images/2024-05-05-161813.jpg?enhanced';
+	import w01 from '$lib/images/2024SpainAndPortugal/2024-05-02-125625.jpg?enhanced';
+	import w02 from '$lib/images/2024SpainAndPortugal/2024-05-02-125643.jpg?enhanced';
+	import w03 from '$lib/images/2024SpainAndPortugal/2024-05-05-161813.jpg?enhanced';
 
 	export const imagesArray = [
 		{
