@@ -12,6 +12,7 @@
 	import p3 from '$lib/images/birds/2026/11/2026-11-09-171612.jpg?enhanced';
 	import p4 from '$lib/images/birds/2026/11/2026-11-09-171652.jpg?enhanced';
 	import p5 from '$lib/images/birds/2026/11/2026-11-09-171715.jpg?enhanced';
+	import p6 from '$lib/images/birds/2026/11/2026-11-16-153048.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -38,6 +39,11 @@
 			image: p5,
 			caption: 'Inglewood Bird Sanctuary, Calgary, Alberta.',
 			filename: '2026-11-09-171715.jpg'
+		},
+		{
+			image: p6,
+			caption: 'Elliston Lake, Calgary, Alberta.',
+			filename: '2026-11-16-153048.jpg'
 		}
 	];
 </script>

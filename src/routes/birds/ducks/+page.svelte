@@ -357,12 +357,12 @@
 				image: d196,
 				caption:
 					'Adult pair of <strong>Common Goldeneyes</strong><br/>Elliston Lake, Calgary, Alberta. November, 2026'
-			},
-			{
-				image: d197,
-				caption:
-					'Female <strong>Common Goldeneye</strong><br/>Elliston Lake, Calgary, Alberta. November, 2026'
 			}
+			// {
+			// 	image: d197,
+			// 	caption:
+			// 		'Female <strong>Common Goldeneye</strong><br/>Elliston Lake, Calgary, Alberta. November, 2026'
+			// }
 		],
 
 		// MALLARD
@@ -430,6 +430,11 @@
 				image: d171,
 				caption:
 					'<strong>Common Mergansers</strong>s <br/>Inglewood Bird Sanctuary, Calgary, Alberta. November, 2026'
+			},
+			{
+				image: d197,
+				caption:
+					'<strong>Common Merganser</strong>s <br/>Elliston Lake, Calgary, Alberta. November, 2026'
 			}
 		],
 		// HOODED MERGANSER

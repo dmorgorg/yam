@@ -37,8 +37,10 @@
 
 			<a href="/birdlist">
 				<div class="photo-link">
-					<enhanced:img src={homeBirdList} alt="partial bird list" />
-					My Bird List
+					<div class="w-50">
+						<enhanced:img src={homeBirdList} alt="partial bird list" />
+						My Bird List
+					</div>
 				</div>
 			</a>
 		</div>

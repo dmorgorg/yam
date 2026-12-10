@@ -102,4 +102,9 @@ body {
 }
 .bird-list-species-page main .filename {
   font-family: jost;
+}
+
+.w-50 {
+  width: 50%;
+  margin-inline: auto;
 }/*# sourceMappingURL=app.css.map */

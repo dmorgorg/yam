@@ -10,7 +10,7 @@
 	import p1 from '$lib/images/birds/2026/11/2026-11-16-150158.jpg?enhanced';
 	import p2 from '$lib/images/birds/2026/11/2026-11-16-150735.jpg?enhanced';
 	import p3 from '$lib/images/birds/2026/11/2026-11-16-151153.jpg?enhanced';
-	import p4 from '$lib/images/birds/2026/11/2026-11-16-153048.jpg?enhanced';
+	// import p4 from '$lib/images/birds/2026/11/2026-11-16-153048.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -27,12 +27,12 @@
 			image: p3,
 			caption: 'Elliston Lake, Calgary, Alberta.',
 			filename: '2026-11-16-151153.jpg'
-		},
-		{
-			image: p4,
-			caption: 'Elliston Lake, Calgary, Alberta.',
-			filename: '2026-11-16-153048.jpg'
 		}
+		// {
+		// 	image: p4,
+		// 	caption: 'Elliston Lake, Calgary, Alberta.',
+		// 	filename: '2026-11-16-153048.jpg'
+		// }
 	];
 </script>
 
