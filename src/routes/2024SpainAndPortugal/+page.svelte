@@ -37,6 +37,7 @@
 	import sp27 from '$lib/images/2024SpainAndPortugal/2024-05-12-175945.jpg?enhanced';
 	import sp027 from '$lib/images/2024SpainAndPortugal/2024-05-12-180010.jpg?enhanced';
 	import sp28 from '$lib/images/2024SpainAndPortugal/2024-05-12-180351.jpg?enhanced';
+	import sp29 from '$lib/images/2024SpainAndPortugal/2024-05-14-121055.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -183,13 +184,19 @@
 		},
 		{
 			image: sp027,
-			caption: '',
+			caption: 'Bike shop detail',
 			filename: '2024-05-12-180010.jpg'
 		},
 		{
 			image: sp28,
 			caption: 'Another bike shop on the outskirts of Le&oacute;n',
 			filename: '2024-05-12-180351.jpg'
+		},
+		{
+			image: sp29,
+			caption:
+				'Le&oacute;n, with the camino route marked in shells, and the cathedral in the background',
+			filename: '2024-05-14-121055.jpg'
 		}
 	];
 </script>
