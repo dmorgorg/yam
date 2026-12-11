@@ -11,6 +11,9 @@
 	import w02 from '$lib/images/2024SpainAndPortugal/2024-05-02-125643.jpg?enhanced';
 	import w03 from '$lib/images/2024SpainAndPortugal/2024-05-05-161813.jpg?enhanced';
 	import w04 from '$lib/images/2024SpainAndPortugal/2024-05-05-165729.jpg?enhanced';
+	import w05 from '$lib/images/2024SpainAndPortugal/2024-05-12-133951.jpg?enhanced';
+	import w06 from '$lib/images/2024SpainAndPortugal/2024-05-12-180010.jpg?enhanced';
+	import w07 from '$lib/images/2024SpainAndPortugal/2024-05-12-180351.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -32,6 +35,21 @@
 			image: w04,
 			caption: 'The Camino Primitivo starts in Oviedo',
 			filename: '2024-05-05-165729.jpg'
+		},
+		{
+			image: w05,
+			caption: 'By the train station in Villamanin (between Pola de Lena and Le&oacute;n).',
+			filename: '2024-05-12-133951.jpg'
+		},
+		{
+			image: w06,
+			caption: 'A bike shop on the outskirts of Le&oacute;n',
+			filename: '2024-05-12-180010.jpg'
+		},
+		{
+			image: w07,
+			caption: 'Another bike shop on the outskirts of Le&oacute;n',
+			filename: '2024-05-12-180351.jpg'
 		}
 	];
 </script>
@@ -57,7 +75,7 @@
 					/>
 				</button>
 				<div class="caption">{@html img.caption}</div>
-				<div class="filename">{@html img.filename}</div>
+				<div class="filename">({@html img.filename})</div>
 			</div>
 		{/each}
 	</main>

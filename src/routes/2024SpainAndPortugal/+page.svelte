@@ -25,11 +25,18 @@
 	import sp16 from '$lib/images/2024SpainAndPortugal/2024-05-11-125619.jpg?enhanced';
 	import sp17 from '$lib/images/2024SpainAndPortugal/2024-05-11-151131.jpg?enhanced';
 	import sp18 from '$lib/images/2024SpainAndPortugal/2024-05-11-163745.jpg?enhanced';
-	import sp19 from '$lib/images/2024SpainAndPortugal/2024-05-11-185737.jpg?enhanced';
-	import sp20 from '$lib/images/2024SpainAndPortugal/2024-05-12-085213.jpg?enhanced';
-	import sp21 from '$lib/images/2024SpainAndPortugal/2024-05-12-085238.jpg?enhanced';
-	import sp22 from '$lib/images/2024SpainAndPortugal/2024-05-12-085238.jpg?enhanced';
-	import sp23 from '$lib/images/2024SpainAndPortugal/2024-05-12-133951.jpg?enhanced';
+	import sp018 from '$lib/images/2024SpainAndPortugal/2024-05-11-165755.jpg?enhanced';
+	import sp19 from '$lib/images/2024SpainAndPortugal/2024-05-11-180051.jpg?enhanced';
+	import sp20 from '$lib/images/2024SpainAndPortugal/2024-05-11-181626.jpg?enhanced';
+	import sp21 from '$lib/images/2024SpainAndPortugal/2024-05-11-185737.jpg?enhanced';
+	import sp22 from '$lib/images/2024SpainAndPortugal/2024-05-12-085213.jpg?enhanced';
+	import sp23 from '$lib/images/2024SpainAndPortugal/2024-05-12-090315.jpg?enhanced';
+	import sp24 from '$lib/images/2024SpainAndPortugal/2024-05-12-133951.jpg?enhanced';
+	import sp25 from '$lib/images/2024SpainAndPortugal/2024-05-12-134752.jpg?enhanced';
+	import sp26 from '$lib/images/2024SpainAndPortugal/2024-05-12-153544.jpg?enhanced';
+	import sp27 from '$lib/images/2024SpainAndPortugal/2024-05-12-175945.jpg?enhanced';
+	import sp027 from '$lib/images/2024SpainAndPortugal/2024-05-12-180010.jpg?enhanced';
+	import sp28 from '$lib/images/2024SpainAndPortugal/2024-05-12-180351.jpg?enhanced';
 
 	export const imagesArray = [
 		{
@@ -125,29 +132,64 @@
 			filename: '2024-05-11-163745.jpg'
 		},
 		{
+			image: sp018,
+			caption: 'Weak legs and a heavy bike: There was a lot of pushing the bike on this day.',
+			filename: '2024-05-11-165755.jpg'
+		},
+		{
 			image: sp19,
-			caption: 'Climbing south from Pola de Lena; a hard day with accompanying rain.',
-			filename: '2024-05-11-185737.jpg'
+			caption: 'A rest at the pass.',
+			filename: '2024-05-11-180051.jpg'
 		},
 		{
 			image: sp20,
-			caption: 'Climbing south from Pola de Lena; a hard day with accompanying rain.',
-			filename: '2024-05-12-085213.jpg'
+			caption: 'Gentle downhill with better weather, over the mountains and into the rain shadow.',
+			filename: '2024-05-11-181626.jpg'
 		},
 		{
 			image: sp21,
-			caption: 'Climbing south from Pola de Lena; a hard day with accompanying rain.',
-			filename: '2024-05-12-085238.jpg'
+			caption: 'Plenty to keep rock-climbers occupied.',
+			filename: '2024-05-11-185737.jpg'
 		},
 		{
 			image: sp22,
-			caption: 'Climbing south from Pola de Lena; a hard day with accompanying rain.',
-			filename: '2024-05-12-085238.jpg'
+			caption: 'Villamanin, where a youth hostel provided inexpensive accommodation.',
+			filename: '2024-05-12-085213.jpg'
 		},
 		{
 			image: sp23,
-			caption: 'Climbing south from Pola de Lena; a hard day with accompanying rain.',
+			caption: 'Villamanin.',
 			filename: '2024-05-12-133951.jpg'
+		},
+		{
+			image: sp24,
+			caption: 'Villamanin.',
+			filename: '2024-05-12-133951.jpg'
+		},
+		{
+			image: sp25,
+			caption: 'The railway station, Villamanin. One train stops here everyday',
+			filename: '2024-05-12-134752.jpg'
+		},
+		{
+			image: sp26,
+			caption: 'An easy day down to Le&oacute;n, worthy of few stops to enjoy the surroundings',
+			filename: '2024-05-12-153544.jpg'
+		},
+		{
+			image: sp27,
+			caption: 'A bike shop on the outskirts of Le&oacute;n',
+			filename: '2024-05-12-180010.jpg'
+		},
+		{
+			image: sp027,
+			caption: '',
+			filename: '2024-05-12-180010.jpg'
+		},
+		{
+			image: sp28,
+			caption: 'Another bike shop on the outskirts of Le&oacute;n',
+			filename: '2024-05-12-180351.jpg'
 		}
 	];
 </script>
